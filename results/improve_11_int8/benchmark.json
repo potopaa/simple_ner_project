@@ -1,0 +1,28 @@
+{
+  "reference": {
+    "device": "cpu",
+    "precision": "fp32",
+    "batch_size": 16,
+    "sentences_processed": 1800,
+    "seconds": 345.2759798150005,
+    "sentences_per_second": 5.213221032533,
+    "batch_p50_ms": 2862.604147500008,
+    "batch_p95_ms": 4432.743628450019,
+    "amortized_ms_per_sentence": 191.8199887861114
+  },
+  "candidate": {
+    "device": "cpu",
+    "precision": "fp32",
+    "batch_size": 16,
+    "sentences_processed": 1800,
+    "seconds": 250.90996527800075,
+    "sentences_per_second": 7.1738880438871915,
+    "batch_p50_ms": 2063.349527000014,
+    "batch_p95_ms": 3414.532786149937,
+    "amortized_ms_per_sentence": 139.39442515444486
+  },
+  "selected_data": {
+    "sentences": 600,
+    "sha256": "0ddb9941975a40ba1c992bfc74ffda7d57585a0c6bdb89298ecada8818240f12"
+  }
+}

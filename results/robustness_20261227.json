@@ -1,0 +1,290 @@
+{
+  "scope": "Three independent DeBERTa 10k seed runs, FP32 full English validation; descriptive statistics, not test results.",
+  "sample_seed": 42,
+  "train_data": {
+    "sentences": 10000,
+    "sha256": "04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a"
+  },
+  "validation_data": {
+    "sentences": 11590,
+    "sha256": "14cbfe40afcfb0f3562f0c282f37e60242e533fb1198bf4d51aca2c566e699f9"
+  },
+  "source_sha256": "63532594a24d22faec444b6cafc7d45910238ca3b9bc09af45a7e5419fb985c5",
+  "runs": [
+    {
+      "seed": 42,
+      "run_name": "wikineural_improve_10_deberta",
+      "weights": {
+        "bytes": 735378268,
+        "sha256": "3369bf0a7547dd43887bc05e9fe62c1c51af1827cd93b9cc2269bc54efac3a39"
+      },
+      "metrics": {
+        "LOC": {
+          "precision": 0.9298749577559986,
+          "recall": 0.932079945799458,
+          "f1": 0.9309761461681609,
+          "support": 5904
+        },
+        "MISC": {
+          "precision": 0.8271037794946753,
+          "recall": 0.8590327477770549,
+          "f1": 0.8427659574468085,
+          "support": 4611
+        },
+        "ORG": {
+          "precision": 0.8941739375175908,
+          "recall": 0.9046127562642369,
+          "f1": 0.8993630573248407,
+          "support": 3512
+        },
+        "PER": {
+          "precision": 0.9575573065902578,
+          "recall": 0.9558455488022881,
+          "f1": 0.9567006620146716,
+          "support": 5594
+        },
+        "ALL": {
+          "precision": 0.9064704696633743,
+          "recall": 0.9167728454207227,
+          "f1": 0.9115925503610793,
+          "support": 19621
+        }
+      },
+      "criteria": {
+        "micro_f1_gain_at_least_0_5pp": true,
+        "other_type_f1_drop_at_most_1pp": true
+      },
+      "train_runtime_seconds": 967.3086,
+      "exact_counts": {
+        "true_positive": 17988,
+        "false_positive": 1856,
+        "false_negative": 1633,
+        "gold_support": 19621,
+        "predicted_count": 19844
+      }
+    },
+    {
+      "seed": 43,
+      "run_name": "wikineural_improve_10_deberta_seed43",
+      "weights": {
+        "bytes": 735378268,
+        "sha256": "c21498cb63523aed4a4b85785323da278c2907c4bbef43c4bf56c5f73211ffbb"
+      },
+      "metrics": {
+        "LOC": {
+          "precision": 0.9263895843765648,
+          "recall": 0.9400406504065041,
+          "f1": 0.9331651954602775,
+          "support": 5904
+        },
+        "MISC": {
+          "precision": 0.8289141414141414,
+          "recall": 0.8542615484710475,
+          "f1": 0.8413969881448256,
+          "support": 4611
+        },
+        "ORG": {
+          "precision": 0.8952864803838555,
+          "recall": 0.9031890660592256,
+          "f1": 0.8992204110559887,
+          "support": 3512
+        },
+        "PER": {
+          "precision": 0.9541136404373544,
+          "recall": 0.9515552377547373,
+          "f1": 0.9528327217399087,
+          "support": 5594
+        },
+        "ALL": {
+          "precision": 0.9053108482255223,
+          "recall": 0.9165689822129351,
+          "f1": 0.9109051309324824,
+          "support": 19621
+        }
+      },
+      "criteria": {
+        "micro_f1_gain_at_least_0_5pp": true,
+        "other_type_f1_drop_at_most_1pp": true
+      },
+      "train_runtime_seconds": 818.4329,
+      "exact_counts": {
+        "true_positive": 17984,
+        "false_positive": 1881,
+        "false_negative": 1637,
+        "gold_support": 19621,
+        "predicted_count": 19865
+      }
+    },
+    {
+      "seed": 44,
+      "run_name": "wikineural_improve_10_deberta_seed44",
+      "weights": {
+        "bytes": 735378268,
+        "sha256": "b3f0a01d03be295927cc4a54c977f6ecfa8cc13584dd44787182bfdf5f734285"
+      },
+      "metrics": {
+        "LOC": {
+          "precision": 0.9248409775694677,
+          "recall": 0.9358062330623306,
+          "f1": 0.9302912948307794,
+          "support": 5904
+        },
+        "MISC": {
+          "precision": 0.8349701110162254,
+          "recall": 0.8481891129906745,
+          "f1": 0.8415277030661645,
+          "support": 4611
+        },
+        "ORG": {
+          "precision": 0.8920438571830194,
+          "recall": 0.9034738041002278,
+          "f1": 0.8977224501343897,
+          "support": 3512
+        },
+        "PER": {
+          "precision": 0.9547007010605788,
+          "recall": 0.9494100822309618,
+          "f1": 0.9520480415882405,
+          "support": 5594
+        },
+        "ALL": {
+          "precision": 0.9060572353119628,
+          "recall": 0.9133071708883339,
+          "f1": 0.9096677580649255,
+          "support": 19621
+        }
+      },
+      "criteria": {
+        "micro_f1_gain_at_least_0_5pp": true,
+        "other_type_f1_drop_at_most_1pp": true
+      },
+      "train_runtime_seconds": 793.5802,
+      "exact_counts": {
+        "true_positive": 17920,
+        "false_positive": 1858,
+        "false_negative": 1701,
+        "gold_support": 19621,
+        "predicted_count": 19778
+      }
+    }
+  ],
+  "statistics": {
+    "ALL": {
+      "precision": {
+        "mean": 0.9059461844002865,
+        "sample_sd": 0.0005877326760692986,
+        "min": 0.9053108482255223,
+        "max": 0.9064704696633743,
+        "range": 0.0011596214378519765
+      },
+      "recall": {
+        "mean": 0.9155496661739972,
+        "sample_sd": 0.0019447310563517712,
+        "min": 0.9133071708883339,
+        "max": 0.9167728454207227,
+        "range": 0.003465674532388774
+      },
+      "f1": {
+        "mean": 0.9107218131194957,
+        "sample_sd": 0.0009754026918416509,
+        "min": 0.9096677580649255,
+        "max": 0.9115925503610793,
+        "range": 0.0019247922961538322
+      }
+    },
+    "PER": {
+      "precision": {
+        "mean": 0.955457216029397,
+        "sample_sd": 0.0018422663533533257,
+        "min": 0.9541136404373544,
+        "max": 0.9575573065902578,
+        "range": 0.0034436661529034795
+      },
+      "recall": {
+        "mean": 0.9522702895959957,
+        "sample_sd": 0.003276779188384528,
+        "min": 0.9494100822309618,
+        "max": 0.9558455488022881,
+        "range": 0.00643546657132632
+      },
+      "f1": {
+        "mean": 0.9538604751142736,
+        "sample_sd": 0.00249076834671549,
+        "min": 0.9520480415882405,
+        "max": 0.9567006620146716,
+        "range": 0.004652620426431109
+      }
+    },
+    "LOC": {
+      "precision": {
+        "mean": 0.9270351732340104,
+        "sample_sd": 0.002578338197219247,
+        "min": 0.9248409775694677,
+        "max": 0.9298749577559986,
+        "range": 0.005033980186530895
+      },
+      "recall": {
+        "mean": 0.9359756097560975,
+        "sample_sd": 0.003983054206065354,
+        "min": 0.932079945799458,
+        "max": 0.9400406504065041,
+        "range": 0.00796070460704612
+      },
+      "f1": {
+        "mean": 0.9314775454864059,
+        "sample_sd": 0.0015011252993370812,
+        "min": 0.9302912948307794,
+        "max": 0.9331651954602775,
+        "range": 0.002873900629498105
+      }
+    },
+    "ORG": {
+      "precision": {
+        "mean": 0.8938347583614885,
+        "sample_sd": 0.0016477054289528953,
+        "min": 0.8920438571830194,
+        "max": 0.8952864803838555,
+        "range": 0.0032426232008361255
+      },
+      "recall": {
+        "mean": 0.9037585421412301,
+        "sample_sd": 0.0007533460452917025,
+        "min": 0.9031890660592256,
+        "max": 0.9046127562642369,
+        "range": 0.0014236902050113187
+      },
+      "f1": {
+        "mean": 0.898768639505073,
+        "sample_sd": 0.0009088295434252023,
+        "min": 0.8977224501343897,
+        "max": 0.8993630573248407,
+        "range": 0.0016406071904510044
+      }
+    },
+    "MISC": {
+      "precision": {
+        "mean": 0.830329343975014,
+        "sample_sd": 0.004119695573456689,
+        "min": 0.8271037794946753,
+        "max": 0.8349701110162254,
+        "range": 0.00786633152155014
+      },
+      "recall": {
+        "mean": 0.8538278030795923,
+        "sample_sd": 0.005434814177463315,
+        "min": 0.8481891129906745,
+        "max": 0.8590327477770549,
+        "range": 0.010843634786380396
+      },
+      "f1": {
+        "mean": 0.8418968828859329,
+        "sample_sd": 0.0007554730583786833,
+        "min": 0.8413969881448256,
+        "max": 0.8427659574468085,
+        "range": 0.0013689693019829363
+      }
+    }
+  },
+  "selected_run": "wikineural_improve_10_deberta",
+  "selection_basis": "Original seed 42 selected before seed repeat evaluation; 20k scaling did not pass its separate marginal gain gate."
+}

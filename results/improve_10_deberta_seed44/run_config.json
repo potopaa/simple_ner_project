@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "config": {
+    "model_checkpoint": "microsoft/deberta-v3-base",
+    "output_dir": "/content/simple_ner_v140/runs/wikineural_improve_10_deberta_seed44",
+    "dataset_id": "Babelscape/wikineural",
+    "dataset_config": "default",
+    "max_length": 256,
+    "train_limit": 10000,
+    "validation_limit": 0,
+    "epochs": 3.0,
+    "train_batch_size": 8,
+    "eval_batch_size": 16,
+    "learning_rate": 2e-05,
+    "seed": 44,
+    "device": "cuda",
+    "precision": "fp16",
+    "checkpoint_steps": 500,
+    "misc_loss_weight": 1.0,
+    "focal_gamma": 0.0,
+    "scheduler": "linear",
+    "warmup_ratio": 0.0,
+    "weight_decay": 0.01,
+    "early_stopping_patience": 0,
+    "sampling": "random",
+    "sampling_entity": "MISC",
+    "sampling_boost": 2.0,
+    "lora_rank": 0,
+    "lora_alpha": 16,
+    "sample_seed": 42
+  },
+  "dependencies": {
+    "simple-ner": "1.4.0",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "datasets": "4.8.5",
+    "accelerate": "1.16.0",
+    "tokenizers": "0.22.2",
+    "numpy": "2.4.6",
+    "peft": "0.22.0"
+  },
+  "source_sha256": "63532594a24d22faec444b6cafc7d45910238ca3b9bc09af45a7e5419fb985c5",
+  "train_data": {
+    "sentences": 10000,
+    "sha256": "04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a"
+  },
+  "validation_data": {
+    "sentences": 11590,
+    "sha256": "14cbfe40afcfb0f3562f0c282f37e60242e533fb1198bf4d51aca2c566e699f9"
+  }
+}

@@ -1,0 +1,566 @@
+{
+  "experiment": "IMPROVE-01",
+  "model_run": "xlmr_wikineural_improve_01",
+  "comparison_baseline": "DIAG-01",
+  "export_session_utc": "20261225T105650567091Z",
+  "source_archive_sha256": "20bfabb026ce8cec4b1bbf46df541a263a3cf9764cdb18a2061467b56a7c0832",
+  "evidence_scope": "User-provided Colab report; aggregates and metadata only, no raw examples or model weights.",
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "gpu": "Tesla T4",
+    "gpu_memory_gib": 14.56317138671875,
+    "cuda_available": true,
+    "cuda": "13.0",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "datasets": "4.8.5",
+    "accelerate": "1.16.0",
+    "simple_ner": "1.2.0",
+    "source_sha256": "13b1fb8a168276c21d4144f3a74786303ccaf7462f2aac0e38c195b5e2b0a86a",
+    "session_id": "20261225T105650567091Z",
+    "profile": "improve_01",
+    "run_mode": "new",
+    "experiment": "IMPROVE-01",
+    "training_limit": 10000,
+    "validation_limit": 0,
+    "analysis_split": "validation",
+    "analysis_limit": 0,
+    "analysis_batch_size": 16,
+    "analysis_max_examples": 5,
+    "analysis_seed": 42
+  },
+  "training_configuration": {
+    "model_checkpoint": "xlm-roberta-base",
+    "dataset_id": "Babelscape/wikineural",
+    "dataset_config": "default",
+    "max_length": 256,
+    "train_limit": 10000,
+    "validation_limit": 0,
+    "epochs": 3.0,
+    "train_batch_size": 8,
+    "eval_batch_size": 16,
+    "learning_rate": 2e-05,
+    "seed": 42,
+    "device": "cuda",
+    "precision": "fp16",
+    "checkpoint_steps": 500
+  },
+  "training_dependencies": {
+    "simple-ner": "1.2.0",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "datasets": "4.8.5",
+    "accelerate": "1.16.0",
+    "tokenizers": "0.22.2",
+    "numpy": "2.4.6"
+  },
+  "python_source_sha256": "ccb4397ad2ac6c8458a79ba123bfd86c8aefdae87777e61bc3a88ab6e24659aa",
+  "data_inspection": {
+    "original": {
+      "sentences": 3000,
+      "sha256": "716f9350bff0339ca12b48517a3a1e98c39063f0773e8ffd3cd37b2dbdcba508"
+    },
+    "expanded": {
+      "sentences": 10000,
+      "sha256": "04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a"
+    },
+    "prefix": {
+      "sentences": 3000,
+      "sha256": "716f9350bff0339ca12b48517a3a1e98c39063f0773e8ffd3cd37b2dbdcba508"
+    },
+    "validation": {
+      "sentences": 11590,
+      "sha256": "14cbfe40afcfb0f3562f0c282f37e60242e533fb1198bf4d51aca2c566e699f9"
+    },
+    "original_counts": {
+      "sentences": 3000,
+      "words": 70944,
+      "begin_tag_counts": {
+        "LOC": 1834,
+        "MISC": 1149,
+        "ORG": 734,
+        "PER": 1377
+      }
+    },
+    "expanded_counts": {
+      "sentences": 10000,
+      "words": 237292,
+      "begin_tag_counts": {
+        "LOC": 6063,
+        "MISC": 3815,
+        "ORG": 2661,
+        "PER": 4315
+      }
+    }
+  },
+  "training_data": {
+    "sentences": 10000,
+    "sha256": "04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a"
+  },
+  "validation_data": {
+    "sentences": 11590,
+    "sha256": "14cbfe40afcfb0f3562f0c282f37e60242e533fb1198bf4d51aca2c566e699f9"
+  },
+  "global_step": 3753,
+  "max_steps": 3753,
+  "best_global_step": 3753,
+  "resumed_from_step": 0,
+  "training_summary": {
+    "epoch": 3.0,
+    "step": 3753,
+    "total_flos": 948419755617546.0,
+    "train_loss": 0.05713591180481722,
+    "train_runtime": 1219.3596,
+    "train_samples_per_second": 24.606,
+    "train_steps_per_second": 3.078
+  },
+  "validation_history": [
+    {
+      "epoch": 1.0,
+      "eval_f1": 0.8771125607636704,
+      "eval_loss": 0.05196952447295189,
+      "eval_precision": 0.8670451150283837,
+      "eval_recall": 0.887416543499312,
+      "eval_runtime": 15.8549,
+      "eval_samples_per_second": 731.004,
+      "eval_steps_per_second": 45.727,
+      "step": 1251
+    },
+    {
+      "epoch": 2.0,
+      "eval_f1": 0.888563789537406,
+      "eval_loss": 0.04934876039624214,
+      "eval_precision": 0.8796004993757802,
+      "eval_recall": 0.8977116354925845,
+      "eval_runtime": 17.2438,
+      "eval_samples_per_second": 672.126,
+      "eval_steps_per_second": 42.044,
+      "step": 2502
+    },
+    {
+      "epoch": 3.0,
+      "eval_f1": 0.8957133067688637,
+      "eval_loss": 0.049717195332050323,
+      "eval_precision": 0.89211324570273,
+      "eval_recall": 0.8993425411548851,
+      "eval_runtime": 15.9031,
+      "eval_samples_per_second": 728.789,
+      "eval_steps_per_second": 45.589,
+      "step": 3753
+    }
+  ],
+  "trainer_validation_metrics": {
+    "eval_loss": 0.049717195332050323,
+    "eval_precision": 0.89211324570273,
+    "eval_recall": 0.8993425411548851,
+    "eval_f1": 0.8957133067688637,
+    "eval_runtime": 15.6954,
+    "eval_samples_per_second": 738.432,
+    "eval_steps_per_second": 46.192,
+    "epoch": 3.0
+  },
+  "analysis_config": {
+    "dataset_id": "Babelscape/wikineural",
+    "dataset_config": "default",
+    "split": "validation",
+    "limit": 0,
+    "seed": 42,
+    "batch_size": 16,
+    "device": "cuda",
+    "precision": "fp32",
+    "max_length": 256,
+    "selected_data": {
+      "sentences": 11590,
+      "sha256": "14cbfe40afcfb0f3562f0c282f37e60242e533fb1198bf4d51aca2c566e699f9"
+    },
+    "python_source_sha256": "ccb4397ad2ac6c8458a79ba123bfd86c8aefdae87777e61bc3a88ab6e24659aa"
+  },
+  "sentences": 11590,
+  "words": 267839,
+  "sentences_with_entity_errors": 1952,
+  "metrics": {
+    "LOC": {
+      "precision": 0.9084425277823851,
+      "recall": 0.9276761517615176,
+      "f1": 0.9179586021955919,
+      "support": 5904
+    },
+    "MISC": {
+      "precision": 0.8243944636678201,
+      "recall": 0.8267187161136413,
+      "f1": 0.8255549539794261,
+      "support": 4611
+    },
+    "ORG": {
+      "precision": 0.8663697104677061,
+      "recall": 0.8861047835990888,
+      "f1": 0.8761261261261262,
+      "support": 3512
+    },
+    "PER": {
+      "precision": 0.9476156069364162,
+      "recall": 0.9377904898105113,
+      "f1": 0.9426774483378256,
+      "support": 5594
+    },
+    "ALL": {
+      "precision": 0.8921186997623982,
+      "recall": 0.899393506956832,
+      "f1": 0.8957413329272625,
+      "support": 19621
+    }
+  },
+  "exact_counts": {
+    "true_positive": 17647,
+    "false_positive": 2134,
+    "false_negative": 1974,
+    "gold_support": 19621,
+    "predicted_count": 19781
+  },
+  "per_type_counts": {
+    "LOC": {
+      "true_positive": 5477,
+      "false_positive": 552,
+      "false_negative": 427,
+      "gold_errors": {
+        "wrong_type": 270,
+        "wrong_boundary": 63,
+        "wrong_boundary_and_type": 7,
+        "missed": 87,
+        "spurious": 0
+      },
+      "predicted_errors": {
+        "wrong_type": 368,
+        "wrong_boundary": 63,
+        "wrong_boundary_and_type": 22,
+        "missed": 0,
+        "spurious": 99
+      },
+      "gold_support": 5904,
+      "predicted_count": 6029
+    },
+    "MISC": {
+      "true_positive": 3812,
+      "false_positive": 812,
+      "false_negative": 799,
+      "gold_errors": {
+        "wrong_type": 424,
+        "wrong_boundary": 149,
+        "wrong_boundary_and_type": 26,
+        "missed": 200,
+        "spurious": 0
+      },
+      "predicted_errors": {
+        "wrong_type": 378,
+        "wrong_boundary": 149,
+        "wrong_boundary_and_type": 24,
+        "missed": 0,
+        "spurious": 261
+      },
+      "gold_support": 4611,
+      "predicted_count": 4624
+    },
+    "ORG": {
+      "true_positive": 3112,
+      "false_positive": 480,
+      "false_negative": 400,
+      "gold_errors": {
+        "wrong_type": 257,
+        "wrong_boundary": 57,
+        "wrong_boundary_and_type": 22,
+        "missed": 64,
+        "spurious": 0
+      },
+      "predicted_errors": {
+        "wrong_type": 300,
+        "wrong_boundary": 57,
+        "wrong_boundary_and_type": 12,
+        "missed": 0,
+        "spurious": 111
+      },
+      "gold_support": 3512,
+      "predicted_count": 3592
+    },
+    "PER": {
+      "true_positive": 5246,
+      "false_positive": 290,
+      "false_negative": 348,
+      "gold_errors": {
+        "wrong_type": 291,
+        "wrong_boundary": 25,
+        "wrong_boundary_and_type": 10,
+        "missed": 22,
+        "spurious": 0
+      },
+      "predicted_errors": {
+        "wrong_type": 196,
+        "wrong_boundary": 25,
+        "wrong_boundary_and_type": 7,
+        "missed": 0,
+        "spurious": 62
+      },
+      "gold_support": 5594,
+      "predicted_count": 5536
+    }
+  },
+  "alignment_counts": {
+    "exact": 17647,
+    "wrong_type": 1242,
+    "wrong_boundary": 294,
+    "wrong_boundary_and_type": 65,
+    "missed": 373,
+    "spurious": 533
+  },
+  "diagnostic_error_events": 2507,
+  "span_alignment_matrix": {
+    "LOC": {
+      "LOC": 5540,
+      "MISC": 131,
+      "ORG": 109,
+      "PER": 37,
+      "NONE": 87
+    },
+    "MISC": {
+      "LOC": 207,
+      "MISC": 3961,
+      "ORG": 128,
+      "PER": 115,
+      "NONE": 200
+    },
+    "ORG": {
+      "LOC": 107,
+      "MISC": 121,
+      "ORG": 3169,
+      "PER": 51,
+      "NONE": 64
+    },
+    "PER": {
+      "LOC": 76,
+      "MISC": 150,
+      "ORG": 75,
+      "PER": 5271,
+      "NONE": 22
+    },
+    "NONE": {
+      "LOC": 99,
+      "MISC": 261,
+      "ORG": 111,
+      "PER": 62,
+      "NONE": 0
+    }
+  },
+  "bio_word_confusion_matrix": {
+    "O": {
+      "O": 234127,
+      "B-PER": 51,
+      "I-PER": 9,
+      "B-ORG": 67,
+      "I-ORG": 24,
+      "B-LOC": 69,
+      "I-LOC": 17,
+      "B-MISC": 215,
+      "I-MISC": 83
+    },
+    "B-PER": {
+      "O": 26,
+      "B-PER": 5250,
+      "I-PER": 16,
+      "B-ORG": 74,
+      "I-ORG": 0,
+      "B-LOC": 76,
+      "I-LOC": 0,
+      "B-MISC": 143,
+      "I-MISC": 8
+    },
+    "I-PER": {
+      "O": 8,
+      "B-PER": 6,
+      "I-PER": 4051,
+      "B-ORG": 0,
+      "I-ORG": 21,
+      "B-LOC": 1,
+      "I-LOC": 3,
+      "B-MISC": 0,
+      "I-MISC": 17
+    },
+    "B-ORG": {
+      "O": 71,
+      "B-PER": 51,
+      "I-PER": 1,
+      "B-ORG": 3147,
+      "I-ORG": 9,
+      "B-LOC": 111,
+      "I-LOC": 2,
+      "B-MISC": 116,
+      "I-MISC": 4
+    },
+    "I-ORG": {
+      "O": 49,
+      "B-PER": 1,
+      "I-PER": 8,
+      "B-ORG": 17,
+      "I-ORG": 2771,
+      "B-LOC": 4,
+      "I-LOC": 56,
+      "B-MISC": 2,
+      "I-MISC": 55
+    },
+    "B-LOC": {
+      "O": 84,
+      "B-PER": 37,
+      "I-PER": 2,
+      "B-ORG": 113,
+      "I-ORG": 1,
+      "B-LOC": 5519,
+      "I-LOC": 15,
+      "B-MISC": 129,
+      "I-MISC": 4
+    },
+    "I-LOC": {
+      "O": 41,
+      "B-PER": 0,
+      "I-PER": 2,
+      "B-ORG": 1,
+      "I-ORG": 33,
+      "B-LOC": 16,
+      "I-LOC": 2244,
+      "B-MISC": 2,
+      "I-MISC": 31
+    },
+    "B-MISC": {
+      "O": 137,
+      "B-PER": 108,
+      "I-PER": 3,
+      "B-ORG": 125,
+      "I-ORG": 5,
+      "B-LOC": 185,
+      "I-LOC": 2,
+      "B-MISC": 3525,
+      "I-MISC": 83
+    },
+    "I-MISC": {
+      "O": 130,
+      "B-PER": 14,
+      "I-PER": 13,
+      "B-ORG": 18,
+      "I-ORG": 51,
+      "B-LOC": 25,
+      "I-LOC": 23,
+      "B-MISC": 310,
+      "I-MISC": 3971
+    }
+  },
+  "model_export_manifest": {
+    "run_name": "xlmr_wikineural_improve_01",
+    "files": {
+      "model/config.json": {
+        "bytes": 1015,
+        "sha256": "2eb50e2c571aaf0483a0fb34c1e5c044d42ffb15c56595ecc45c12587565c3a9"
+      },
+      "model/model.safetensors": {
+        "bytes": 1109863956,
+        "sha256": "68ed1f82d2aac53c816fdd427d232e1bb85567248c5d43706d20f08f9611cdff"
+      },
+      "model/ner_config.json": {
+        "bytes": 549,
+        "sha256": "53bed770a7d5473f1e3c586e8ce51938e97f16c9efe381034c62301382e8231a"
+      },
+      "model/sentencepiece.bpe.model": {
+        "bytes": 5069051,
+        "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865"
+      },
+      "model/special_tokens_map.json": {
+        "bytes": 280,
+        "sha256": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f"
+      },
+      "model/tokenizer.json": {
+        "bytes": 17082832,
+        "sha256": "d0091a328b3441d754e481db5a390d7f3b8dabc6016869fd13ba350d23ddc4cd"
+      },
+      "model/tokenizer_config.json": {
+        "bytes": 1178,
+        "sha256": "ccf223ba3d5b3cc7fa6c3bf451f3bb40557a5c92b0aa33f63d17802ff1a96fd9"
+      },
+      "model/training_args.bin": {
+        "bytes": 5905,
+        "sha256": "3ceca556b6d6342f9b6c496cba0e477d844f2fcce3b739e06a6dfa31e26c4f49"
+      },
+      "run_config.json": {
+        "bytes": 1074,
+        "sha256": "e62826acf496af20d215928440a9bd3905a75ea089ed9928cda86b69721feac0"
+      },
+      "run_complete.json": {
+        "bytes": 131,
+        "sha256": "c825c8030964910b1ed3123e8a53d12b5f60498331f68a126f64ccd232804c70"
+      },
+      "trainer_state.json": {
+        "bytes": 3305,
+        "sha256": "8c0ee975ffb33af974c542e134115e9bc684863ef800db4f874cc0b62007a8c4"
+      },
+      "validation_metrics.json": {
+        "bytes": 264,
+        "sha256": "275784d7971af5ee3a98dfc462f7359428eed444d453d88d2d7205a028940bfc"
+      },
+      "training_command.json": {
+        "bytes": 519,
+        "sha256": "da0160de65a77495fae1aa3fc6211c2367406b5eb9e34d19bf200db9758d26d4"
+      },
+      "training_environment.json": {
+        "bytes": 628,
+        "sha256": "ff5a1d2ad1a56d576a5bf569add518ae41c0683b14ea821a8052082f15bcfb33"
+      }
+    }
+  },
+  "metric_delta_vs_diag_01": {
+    "LOC": {
+      "precision": -0.005359510566207093,
+      "recall": 0.03167344173441733,
+      "f1": 0.013143755706239268
+    },
+    "MISC": {
+      "precision": 0.05488448181664041,
+      "recall": -0.000867490782910374,
+      "f1": 0.028062790970021734
+    },
+    "ORG": {
+      "precision": 0.025765683622068436,
+      "recall": 0.03018223234624151,
+      "f1": 0.027931995200618398
+    },
+    "PER": {
+      "precision": 0.01744104334539376,
+      "recall": 0.004290311047550954,
+      "f1": 0.01084304434068073
+    },
+    "ALL": {
+      "precision": 0.02272357487524801,
+      "recall": 0.015952296009377753,
+      "f1": 0.01937944309182693
+    }
+  },
+  "alignment_delta_vs_diag_01": {
+    "exact": 313,
+    "wrong_type": -220,
+    "wrong_boundary": -62,
+    "wrong_boundary_and_type": -25,
+    "missed": -6,
+    "spurious": -163
+  },
+  "diagnostic_error_event_delta_vs_diag_01": -476,
+  "acceptance_criteria": {
+    "micro_f1_at_least_baseline_plus_0_005": true,
+    "wrong_type_count_reduced": true,
+    "misc_f1_improved": true,
+    "no_other_type_f1_decrease_over_0_01": true
+  },
+  "decision": "Accepted as leading validation candidate; no held-out evaluation or benchmark yet.",
+  "test_evaluation": null,
+  "benchmark": null,
+  "limitations": [
+    "Single seed; expanded data increases optimizer steps and compute. Not equal-compute.",
+    "Training runtime differs in storage workflow; not a controlled speed comparison.",
+    "Model hash reported by Colab; actual model bytes and persistence cannot be independently verified from report.",
+    "MISC precision improved but recall slightly decreased."
+  ]
+}

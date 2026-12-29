@@ -1,0 +1,62 @@
+{
+  "profile_id": "improve_11_int8",
+  "profile": {
+    "run_name": "xlmr_wikineural_improve_11_int8",
+    "kind": "int8",
+    "hypothesis": "Measure CPU dynamic INT8 parity and throughput.",
+    "changes": {}
+  },
+  "resolved_config": {
+    "model_checkpoint": "xlm-roberta-base",
+    "output_dir": "/content/simple_ner_v140/runs/xlmr_wikineural_improve_11_int8",
+    "dataset_id": "Babelscape/wikineural",
+    "dataset_config": "default",
+    "max_length": 256,
+    "train_limit": 10000,
+    "validation_limit": 0,
+    "epochs": 3.0,
+    "train_batch_size": 8,
+    "eval_batch_size": 16,
+    "learning_rate": 2e-05,
+    "seed": 42,
+    "device": "cuda",
+    "precision": "fp16",
+    "checkpoint_steps": 500,
+    "misc_loss_weight": 1.0,
+    "focal_gamma": 0.0,
+    "scheduler": "linear",
+    "warmup_ratio": 0.0,
+    "weight_decay": 0.01,
+    "early_stopping_patience": 0,
+    "sampling": "random",
+    "sampling_entity": "MISC",
+    "sampling_boost": 2.0,
+    "lora_rank": 0,
+    "lora_alpha": 16,
+    "sample_seed": null
+  },
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "device": "cpu",
+    "gpu": null,
+    "cuda": null,
+    "dependencies": {
+      "simple-ner": "1.4.0",
+      "torch": "2.14.1+cpu",
+      "transformers": "4.57.6",
+      "datasets": "4.8.5",
+      "accelerate": "1.16.0",
+      "tokenizers": "0.22.2",
+      "numpy": "2.4.6",
+      "peft": "0.22.0"
+    },
+    "python_source_sha256": "63532594a24d22faec444b6cafc7d45910238ca3b9bc09af45a7e5419fb985c5"
+  },
+  "preflight": "passed",
+  "model": "/content/drive/MyDrive/NER/simple_ner_runs/xlmr_wikineural_improve_01/model",
+  "model_weights": {
+    "bytes": 1109863956,
+    "sha256": "68ed1f82d2aac53c816fdd427d232e1bb85567248c5d43706d20f08f9611cdff"
+  }
+}

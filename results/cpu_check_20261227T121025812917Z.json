@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "source_sha256": "63532594a24d22faec444b6cafc7d45910238ca3b9bc09af45a7e5419fb985c5",
+  "tests": "all discovered tests passed, none skipped",
+  "ruff_check": "passed",
+  "ruff_format_check": "passed",
+  "formatted_before_check": false
+}

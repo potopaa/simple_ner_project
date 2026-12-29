@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "dataset": {
+    "id": "Babelscape/wikineural",
+    "config": "default",
+    "splits": [
+      "train_en",
+      "val_en"
+    ],
+    "seed": 42
+  },
+  "reference_identities_verified": true,
+  "full_train": {
+    "identity": {
+      "sentences": 92720,
+      "sha256": "030169709519e08f4c055aa1b1fe15bbf0fc7ca0bd233581b3f04b569e92d765"
+    },
+    "sentences": 92720,
+    "words": 2193679,
+    "unique_token_sequences": 92720,
+    "unique_annotated_rows": 92720,
+    "exact_duplicate_rows": 0,
+    "conflicting_label_groups": 0,
+    "rows_in_conflicting_label_groups": 0,
+    "invalid_bio_transitions": 3840,
+    "rows_with_invalid_bio": 2642,
+    "rows_without_entities": 0,
+    "tag_counts": {
+      "O": 1936105,
+      "B-PER": 40264,
+      "I-PER": 29466,
+      "B-ORG": 24225,
+      "I-ORG": 20396,
+      "B-LOC": 54902,
+      "I-LOC": 18767,
+      "B-MISC": 36163,
+      "I-MISC": 33391
+    },
+    "entity_span_counts": {
+      "LOC": 54903,
+      "MISC": 39995,
+      "ORG": 24226,
+      "PER": 40270
+    },
+    "rows_with_entity_type": {
+      "LOC": 34260,
+      "MISC": 29750,
+      "ORG": 19178,
+      "PER": 28516
+    },
+    "word_length": {
+      "min": 2,
+      "mean": 23.659178170836928,
+      "p50": 21,
+      "p95": 45,
+      "max": 165
+    }
+  },
+  "validation": {
+    "identity": {
+      "sentences": 11590,
+      "sha256": "14cbfe40afcfb0f3562f0c282f37e60242e533fb1198bf4d51aca2c566e699f9"
+    },
+    "sentences": 11590,
+    "words": 267839,
+    "unique_token_sequences": 11590,
+    "unique_annotated_rows": 11590,
+    "exact_duplicate_rows": 0,
+    "conflicting_label_groups": 0,
+    "rows_in_conflicting_label_groups": 0,
+    "invalid_bio_transitions": 439,
+    "rows_with_invalid_bio": 301,
+    "rows_without_entities": 0,
+    "tag_counts": {
+      "O": 234662,
+      "B-PER": 5593,
+      "I-PER": 4107,
+      "B-ORG": 3512,
+      "I-ORG": 2963,
+      "B-LOC": 5904,
+      "I-LOC": 2370,
+      "B-MISC": 4173,
+      "I-MISC": 4555
+    },
+    "entity_span_counts": {
+      "LOC": 5904,
+      "MISC": 4611,
+      "ORG": 3512,
+      "PER": 5594
+    },
+    "rows_with_entity_type": {
+      "LOC": 3846,
+      "MISC": 3473,
+      "ORG": 2799,
+      "PER": 3892
+    },
+    "word_length": {
+      "min": 2,
+      "mean": 23.109490940465918,
+      "p50": 21,
+      "p95": 43,
+      "max": 143
+    }
+  },
+  "full_train_validation_overlap": {
+    "validation_rows_with_matching_tokens": 0,
+    "validation_rows_with_matching_annotation": 0,
+    "validation_rows_with_conflicting_training_annotation": 0
+  },
+  "reference_train": {
+    "identity": {
+      "sentences": 10000,
+      "sha256": "04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a"
+    },
+    "sentences": 10000,
+    "words": 237292,
+    "unique_token_sequences": 10000,
+    "unique_annotated_rows": 10000,
+    "exact_duplicate_rows": 0,
+    "conflicting_label_groups": 0,
+    "rows_in_conflicting_label_groups": 0,
+    "invalid_bio_transitions": 405,
+    "rows_with_invalid_bio": 291,
+    "rows_without_entities": 0,
+    "tag_counts": {
+      "O": 209394,
+      "B-PER": 4315,
+      "I-PER": 3207,
+      "B-ORG": 2661,
+      "I-ORG": 2346,
+      "B-LOC": 6063,
+      "I-LOC": 2042,
+      "B-MISC": 3815,
+      "I-MISC": 3449
+    },
+    "entity_span_counts": {
+      "LOC": 6063,
+      "MISC": 4219,
+      "ORG": 2661,
+      "PER": 4316
+    },
+    "rows_with_entity_type": {
+      "LOC": 3740,
+      "MISC": 3099,
+      "ORG": 2120,
+      "PER": 3019
+    },
+    "word_length": {
+      "min": 2,
+      "mean": 23.7292,
+      "p50": 21,
+      "p95": 45,
+      "max": 159
+    }
+  },
+  "reference_train_validation_overlap": {
+    "validation_rows_with_matching_tokens": 0,
+    "validation_rows_with_matching_annotation": 0,
+    "validation_rows_with_conflicting_training_annotation": 0
+  },
+  "registered_policy_previews": {
+    "improve_06_scale": {
+      "changes": {
+        "train_limit": 20000
+      },
+      "data": {
+        "identity": {
+          "sentences": 20000,
+          "sha256": "078e2c3ddfe10c89aa5cfa4570b1a05d7e68e443a00fc39810618ca9e1fcbf62"
+        },
+        "sentences": 20000,
+        "words": 473674,
+        "unique_token_sequences": 20000,
+        "unique_annotated_rows": 20000,
+        "exact_duplicate_rows": 0,
+        "conflicting_label_groups": 0,
+        "rows_in_conflicting_label_groups": 0,
+        "invalid_bio_transitions": 814,
+        "rows_with_invalid_bio": 570,
+        "rows_without_entities": 0,
+        "tag_counts": {
+          "O": 417974,
+          "B-PER": 8754,
+          "I-PER": 6502,
+          "B-ORG": 5297,
+          "I-ORG": 4561,
+          "B-LOC": 11943,
+          "I-LOC": 3974,
+          "B-MISC": 7629,
+          "I-MISC": 7040
+        },
+        "entity_span_counts": {
+          "LOC": 11943,
+          "MISC": 8440,
+          "ORG": 5298,
+          "PER": 8756
+        },
+        "rows_with_entity_type": {
+          "LOC": 7432,
+          "MISC": 6269,
+          "ORG": 4210,
+          "PER": 6166
+        },
+        "word_length": {
+          "min": 2,
+          "mean": 23.6837,
+          "p50": 21,
+          "p95": 45,
+          "max": 163
+        }
+      },
+      "overlap": {
+        "validation_rows_with_matching_tokens": 0,
+        "validation_rows_with_matching_annotation": 0,
+        "validation_rows_with_conflicting_training_annotation": 0
+      }
+    },
+    "improve_06_sampling": {
+      "changes": {
+        "sampling": "entity",
+        "sampling_entity": "MISC",
+        "sampling_boost": 2.0
+      },
+      "data": {
+        "identity": {
+          "sentences": 10000,
+          "sha256": "befd63b0428054bfcaeb0e06d2d31d36c4bcb8772546d3d57411e616a09f6d91"
+        },
+        "sentences": 10000,
+        "words": 239897,
+        "unique_token_sequences": 10000,
+        "unique_annotated_rows": 10000,
+        "exact_duplicate_rows": 0,
+        "conflicting_label_groups": 0,
+        "rows_in_conflicting_label_groups": 0,
+        "invalid_bio_transitions": 389,
+        "rows_with_invalid_bio": 285,
+        "rows_without_entities": 0,
+        "tag_counts": {
+          "O": 211744,
+          "B-PER": 3796,
+          "I-PER": 2683,
+          "B-ORG": 2292,
+          "I-ORG": 1958,
+          "B-LOC": 5038,
+          "I-LOC": 1716,
+          "B-MISC": 5863,
+          "I-MISC": 4807
+        },
+        "entity_span_counts": {
+          "LOC": 5038,
+          "MISC": 6252,
+          "ORG": 2292,
+          "PER": 3796
+        },
+        "rows_with_entity_type": {
+          "LOC": 3150,
+          "MISC": 4668,
+          "ORG": 1828,
+          "PER": 2704
+        },
+        "word_length": {
+          "min": 2,
+          "mean": 23.9897,
+          "p50": 22,
+          "p95": 46,
+          "max": 159
+        }
+      },
+      "overlap": {
+        "validation_rows_with_matching_tokens": 0,
+        "validation_rows_with_matching_annotation": 0,
+        "validation_rows_with_conflicting_training_annotation": 0
+      }
+    },
+    "improve_06_dedup": {
+      "changes": {
+        "sampling": "deduplicated"
+      },
+      "data": {
+        "identity": {
+          "sentences": 10000,
+          "sha256": "04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a"
+        },
+        "sentences": 10000,
+        "words": 237292,
+        "unique_token_sequences": 10000,
+        "unique_annotated_rows": 10000,
+        "exact_duplicate_rows": 0,
+        "conflicting_label_groups": 0,
+        "rows_in_conflicting_label_groups": 0,
+        "invalid_bio_transitions": 405,
+        "rows_with_invalid_bio": 291,
+        "rows_without_entities": 0,
+        "tag_counts": {
+          "O": 209394,
+          "B-PER": 4315,
+          "I-PER": 3207,
+          "B-ORG": 2661,
+          "I-ORG": 2346,
+          "B-LOC": 6063,
+          "I-LOC": 2042,
+          "B-MISC": 3815,
+          "I-MISC": 3449
+        },
+        "entity_span_counts": {
+          "LOC": 6063,
+          "MISC": 4219,
+          "ORG": 2661,
+          "PER": 4316
+        },
+        "rows_with_entity_type": {
+          "LOC": 3740,
+          "MISC": 3099,
+          "ORG": 2120,
+          "PER": 3019
+        },
+        "word_length": {
+          "min": 2,
+          "mean": 23.7292,
+          "p50": 21,
+          "p95": 45,
+          "max": 159
+        }
+      },
+      "overlap": {
+        "validation_rows_with_matching_tokens": 0,
+        "validation_rows_with_matching_annotation": 0,
+        "validation_rows_with_conflicting_training_annotation": 0
+      }
+    }
+  },
+  "method": {
+    "duplicate_definition": "Identical ordered words and gold label IDs.",
+    "conflict_definition": "Same ordered words, different gold label IDs.",
+    "matching": "SHA-256 signatures of exact ordered JSON sequences.",
+    "entity_counts": "Existing evaluator BIO-to-span rule, including orphan I.",
+    "length_unit": "Words, not model subword tokens.",
+    "raw_dataset_text_exported": false,
+    "held_out_test_requested": false,
+    "gold_labels_modified": false,
+    "training_performed": false
+  },
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "device": "cpu",
+    "datasets": "4.8.5",
+    "numpy": "2.4.6",
+    "package_source_sha256": "63532594a24d22faec444b6cafc7d45910238ca3b9bc09af45a7e5419fb985c5",
+    "audit_script_sha256": "fe0634ce6f85ca907ed1b73a3ea31ef4d9a87e2503f7e8a26847840238b01abf"
+  }
+}

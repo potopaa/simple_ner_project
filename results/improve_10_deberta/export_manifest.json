@@ -1,0 +1,57 @@
+{
+  "run_name": "wikineural_improve_10_deberta",
+  "files": {
+    "model/added_tokens.json": {
+      "bytes": 23,
+      "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+    },
+    "model/config.json": {
+      "bytes": 1225,
+      "sha256": "38fda7e3d3defbedc6cbabe1e3e3782a647e82549bfcbceae7c4ee894b3e5391"
+    },
+    "model/model.safetensors": {
+      "bytes": 735378268,
+      "sha256": "3369bf0a7547dd43887bc05e9fe62c1c51af1827cd93b9cc2269bc54efac3a39"
+    },
+    "model/ner_config.json": {
+      "bytes": 931,
+      "sha256": "b6f0f98488202ad84d9c42f9448a44763eca3b31f77397340b2a11fc71150a44"
+    },
+    "model/special_tokens_map.json": {
+      "bytes": 286,
+      "sha256": "9463f61e1b109a8eb4688b829260d7c6b1e6dff04c98ff7269bb89e2b92369b9"
+    },
+    "model/spm.model": {
+      "bytes": 2464616,
+      "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+    },
+    "model/tokenizer.json": {
+      "bytes": 8656722,
+      "sha256": "78a060608ff0e28a71f287881ab1cba9db18985c821ede2b6cb41dbd7080c4bf"
+    },
+    "model/tokenizer_config.json": {
+      "bytes": 1315,
+      "sha256": "e6c4c771911c211618a2d46488dc7e9e499f051773cd4ff4faeca6fe55fdf569"
+    },
+    "model/training_args.bin": {
+      "bytes": 5905,
+      "sha256": "291916c7918bf49b938cba134aba492a09f6a881fa72c316d2297ccead8cb42b"
+    },
+    "run_complete.json": {
+      "bytes": 132,
+      "sha256": "1aa8459f523877720608617d90e2e0312b87f8b7ccdc3c380dcdf430109405c5"
+    },
+    "run_config.json": {
+      "bytes": 1422,
+      "sha256": "56f4452c84c6ba863ea6c4bffce2cd7a2cb58d18da91a64a176172e92f1d7aa9"
+    },
+    "trainer_state.json": {
+      "bytes": 3206,
+      "sha256": "0dd1cbbfd49afec9e947dfe7d9d04652d8bc7d1bca290f03171062164efca515"
+    },
+    "validation_metrics.json": {
+      "bytes": 266,
+      "sha256": "3e73a4a07cf2f86730df561b151bd393d55fba0724f908932da55028053068d0"
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "status": "report_consistency_verified",
+  "report_session": "20261227T102957709559Z",
+  "source_sha256": "63532594a24d22faec444b6cafc7d45910238ca3b9bc09af45a7e5419fb985c5",
+  "source_report_zip_sha256": "ff2fece229f2f8c6cc417fdba4cad57ea979612a38cf517b2c807684de525830",
+  "reviewed_draft_sha256": "c3b303631c0ba6dcee37371a0cef719a8ae9082760ceb072191f5670e58895b4",
+  "approved_freeze_sha256": "98d20e857f58118e887e1de7d0fd1a122128925b2a8169cb2f10792afbf42202",
+  "freeze_changed_only_approval": true,
+  "model_hashes_match_historical_evidence": true,
+  "archive_source_matches_final_environment": true,
+  "reported_counts_and_benchmarks_consistent": true,
+  "baseline_test_report_equals_historical": true,
+  "model_weights_rehashed_locally": false,
+  "model_metrics_recomputed_locally": false,
+  "test_counts_reconstructed_from_report": {
+    "baseline": {
+      "LOC": {
+        "tp": 5216,
+        "fp": 456,
+        "fn": 739
+      },
+      "MISC": {
+        "tp": 4193,
+        "fp": 1231,
+        "fn": 868
+      },
+      "ORG": {
+        "tp": 2991,
+        "fp": 519,
+        "fn": 458
+      },
+      "PER": {
+        "tp": 4904,
+        "fp": 401,
+        "fn": 306
+      },
+      "ALL": {
+        "tp": 17304,
+        "fp": 2607,
+        "fn": 2371
+      }
+    },
+    "improve_01": {
+      "LOC": {
+        "tp": 5446,
+        "fp": 595,
+        "fn": 509
+      },
+      "MISC": {
+        "tp": 4209,
+        "fp": 861,
+        "fn": 852
+      },
+      "ORG": {
+        "tp": 3062,
+        "fp": 432,
+        "fn": 387
+      },
+      "PER": {
+        "tp": 4909,
+        "fp": 290,
+        "fn": 301
+      },
+      "ALL": {
+        "tp": 17626,
+        "fp": 2178,
+        "fn": 2049
+      }
+    },
+    "selected": {
+      "LOC": {
+        "tp": 5494,
+        "fp": 444,
+        "fn": 461
+      },
+      "MISC": {
+        "tp": 4359,
+        "fp": 870,
+        "fn": 702
+      },
+      "ORG": {
+        "tp": 3189,
+        "fp": 318,
+        "fn": 260
+      },
+      "PER": {
+        "tp": 4976,
+        "fp": 239,
+        "fn": 234
+      },
+      "ALL": {
+        "tp": 18018,
+        "fp": 1871,
+        "fn": 1657
+      }
+    }
+  },
+  "note": "No model weight bytes or dataset rows supplied; report review does not constitute a new GPU evaluation or test suite run."
+}

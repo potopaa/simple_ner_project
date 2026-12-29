@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "date": "2026-12-27",
+  "scope": "Single new-text CPU inference smoke check",
+  "provenance": "Contributor-reported Colab command exit code, installed environment and actual stdout; not a fresh run in the archive-packaging environment.",
+  "model_run": "wikineural_improve_10_deberta",
+  "device": "cpu",
+  "returncode": 0,
+  "environment": {
+    "source": "63532594a24d22faec444b6cafc7d45910238ca3b9bc09af45a7e5419fb985c5",
+    "dependencies": {
+      "simple-ner": "1.4.0",
+      "torch": "2.14.1+cpu",
+      "transformers": "4.57.6",
+      "datasets": "4.8.5",
+      "accelerate": "1.16.0",
+      "tokenizers": "0.22.2",
+      "numpy": "2.4.6",
+      "peft": "0.22.0"
+    },
+    "cuda": false
+  },
+  "predictions": [
+    {
+      "text": "Ada Lovelace worked with Charles Babbage in London.",
+      "entities": [
+        {
+          "type": "PER",
+          "text": "Ada Lovelace",
+          "start": 0,
+          "end": 12,
+          "confidence": 0.999
+        },
+        {
+          "type": "PER",
+          "text": "Charles Babbage",
+          "start": 25,
+          "end": 40,
+          "confidence": 0.999
+        },
+        {
+          "type": "LOC",
+          "text": "London",
+          "start": 44,
+          "end": 50,
+          "confidence": 0.999
+        }
+      ]
+    }
+  ],
+  "review": {
+    "character_offsets_match": true,
+    "expected_spans_and_types_match": true,
+    "model_weights_rehashed_in_this_check": false,
+    "confidence_calibrated": false,
+    "note": "One example is a functional smoke check, not an accuracy benchmark. Confidence values are reported model scores, not calibrated probabilities of correctness."
+  }
+}

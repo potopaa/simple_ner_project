@@ -1,0 +1,53 @@
+{
+  "run_name": "wikineural_improve_10_bert",
+  "files": {
+    "model/config.json": {
+      "bytes": 971,
+      "sha256": "4e1a50935099fcd7288a33cf5a75b2873d740c30bf337209e5b8a1f97fac366b"
+    },
+    "model/model.safetensors": {
+      "bytes": 430929740,
+      "sha256": "8cfdaef280751720a880d1747f9f44c6be87b590f2aebb8369a6663fe2ce8cc1"
+    },
+    "model/ner_config.json": {
+      "bytes": 918,
+      "sha256": "f945486e7e615fd8eac3d3eb12eabbc61569928583fa32767aae42d9f1b4da49"
+    },
+    "model/special_tokens_map.json": {
+      "bytes": 125,
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3"
+    },
+    "model/tokenizer.json": {
+      "bytes": 669021,
+      "sha256": "6391b03e805bd3f746473a3747e4f3a5dca27489cbcd666bc48164835d04c40e"
+    },
+    "model/tokenizer_config.json": {
+      "bytes": 1222,
+      "sha256": "1c441dfe412d9d7e47c960029a48a0159c23a38a9ab41b465d90fb1f520d4ced"
+    },
+    "model/training_args.bin": {
+      "bytes": 5905,
+      "sha256": "7aaf4a8c1a3fb4fe500519edfd5e6d8eeec4e615d4b61297f14de5f9978da101"
+    },
+    "model/vocab.txt": {
+      "bytes": 213450,
+      "sha256": "eeaa9875b23b04b4c54ef759d03db9d1ba1554838f8fb26c5d96fa551df93d02"
+    },
+    "run_complete.json": {
+      "bytes": 129,
+      "sha256": "a934bf60f4bb94fecaab69b288d5e88d09207c9aa7f9f72ef1135a1d6e8e8da1"
+    },
+    "run_config.json": {
+      "bytes": 1409,
+      "sha256": "adbec2c6608ca1091a85dfbdab198e09ab90e7f91e0009159982043530134b93"
+    },
+    "trainer_state.json": {
+      "bytes": 3304,
+      "sha256": "5914309ba36c03e337eeb5a31bac94a4e2ba9cc8a24d712863662f3710c8e3e0"
+    },
+    "validation_metrics.json": {
+      "bytes": 263,
+      "sha256": "5052f728fc8a33de185ada169ba0f4f56a03b372d5efc575adc1c53c9da92e2f"
+    }
+  }
+}

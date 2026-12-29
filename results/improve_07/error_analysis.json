@@ -1,0 +1,322 @@
+{
+  "sentences": 11590,
+  "words": 267839,
+  "sentences_with_entity_errors": 1920,
+  "metrics": {
+    "LOC": {
+      "precision": 0.9109634551495016,
+      "recall": 0.9288617886178862,
+      "f1": 0.9198255618919825,
+      "support": 5904
+    },
+    "MISC": {
+      "precision": 0.8338434630520333,
+      "recall": 0.8271524615050965,
+      "f1": 0.830484485574306,
+      "support": 4611
+    },
+    "ORG": {
+      "precision": 0.8778089887640449,
+      "recall": 0.8898063781321185,
+      "f1": 0.8837669683257918,
+      "support": 3512
+    },
+    "PER": {
+      "precision": 0.9477584960231381,
+      "recall": 0.9372542009295673,
+      "f1": 0.9424770807118461,
+      "support": 5594
+    },
+    "ALL": {
+      "precision": 0.8973890074164381,
+      "recall": 0.9003618571938229,
+      "f1": 0.8988729742793905,
+      "support": 19621
+    }
+  },
+  "exact_counts": {
+    "true_positive": 17666,
+    "false_positive": 2020,
+    "false_negative": 1955,
+    "gold_support": 19621,
+    "predicted_count": 19686
+  },
+  "per_type_counts": {
+    "LOC": {
+      "true_positive": 5484,
+      "false_positive": 536,
+      "false_negative": 420,
+      "gold_errors": {
+        "wrong_type": 270,
+        "wrong_boundary": 55,
+        "wrong_boundary_and_type": 8,
+        "missed": 87,
+        "spurious": 0
+      },
+      "predicted_errors": {
+        "wrong_type": 371,
+        "wrong_boundary": 55,
+        "wrong_boundary_and_type": 21,
+        "missed": 0,
+        "spurious": 89
+      },
+      "gold_support": 5904,
+      "predicted_count": 6020
+    },
+    "MISC": {
+      "true_positive": 3814,
+      "false_positive": 760,
+      "false_negative": 797,
+      "gold_errors": {
+        "wrong_type": 429,
+        "wrong_boundary": 134,
+        "wrong_boundary_and_type": 26,
+        "missed": 208,
+        "spurious": 0
+      },
+      "predicted_errors": {
+        "wrong_type": 378,
+        "wrong_boundary": 134,
+        "wrong_boundary_and_type": 23,
+        "missed": 0,
+        "spurious": 225
+      },
+      "gold_support": 4611,
+      "predicted_count": 4574
+    },
+    "ORG": {
+      "true_positive": 3125,
+      "false_positive": 435,
+      "false_negative": 387,
+      "gold_errors": {
+        "wrong_type": 259,
+        "wrong_boundary": 40,
+        "wrong_boundary_and_type": 20,
+        "missed": 68,
+        "spurious": 0
+      },
+      "predicted_errors": {
+        "wrong_type": 302,
+        "wrong_boundary": 40,
+        "wrong_boundary_and_type": 12,
+        "missed": 0,
+        "spurious": 81
+      },
+      "gold_support": 3512,
+      "predicted_count": 3560
+    },
+    "PER": {
+      "true_positive": 5243,
+      "false_positive": 289,
+      "false_negative": 351,
+      "gold_errors": {
+        "wrong_type": 290,
+        "wrong_boundary": 30,
+        "wrong_boundary_and_type": 9,
+        "missed": 22,
+        "spurious": 0
+      },
+      "predicted_errors": {
+        "wrong_type": 197,
+        "wrong_boundary": 30,
+        "wrong_boundary_and_type": 7,
+        "missed": 0,
+        "spurious": 55
+      },
+      "gold_support": 5594,
+      "predicted_count": 5532
+    }
+  },
+  "alignment_counts": {
+    "exact": 17666,
+    "wrong_type": 1248,
+    "wrong_boundary": 259,
+    "wrong_boundary_and_type": 63,
+    "missed": 385,
+    "spurious": 450
+  },
+  "span_alignment_matrix": {
+    "LOC": {
+      "LOC": 5539,
+      "MISC": 131,
+      "ORG": 110,
+      "PER": 37,
+      "NONE": 87
+    },
+    "MISC": {
+      "LOC": 208,
+      "MISC": 3948,
+      "ORG": 130,
+      "PER": 117,
+      "NONE": 208
+    },
+    "ORG": {
+      "LOC": 108,
+      "MISC": 121,
+      "ORG": 3165,
+      "PER": 50,
+      "NONE": 68
+    },
+    "PER": {
+      "LOC": 76,
+      "MISC": 149,
+      "ORG": 74,
+      "PER": 5273,
+      "NONE": 22
+    },
+    "NONE": {
+      "LOC": 89,
+      "MISC": 225,
+      "ORG": 81,
+      "PER": 55,
+      "NONE": 0
+    }
+  },
+  "bio_word_confusion_matrix": {
+    "O": {
+      "O": 234146,
+      "B-PER": 59,
+      "I-PER": 8,
+      "B-ORG": 67,
+      "I-ORG": 22,
+      "B-LOC": 70,
+      "I-LOC": 16,
+      "B-MISC": 228,
+      "I-MISC": 46
+    },
+    "B-PER": {
+      "O": 26,
+      "B-PER": 5254,
+      "I-PER": 13,
+      "B-ORG": 74,
+      "I-ORG": 0,
+      "B-LOC": 76,
+      "I-LOC": 0,
+      "B-MISC": 145,
+      "I-MISC": 5
+    },
+    "I-PER": {
+      "O": 7,
+      "B-PER": 8,
+      "I-PER": 4053,
+      "B-ORG": 0,
+      "I-ORG": 18,
+      "B-LOC": 1,
+      "I-LOC": 3,
+      "B-MISC": 0,
+      "I-MISC": 17
+    },
+    "B-ORG": {
+      "O": 73,
+      "B-PER": 50,
+      "I-PER": 1,
+      "B-ORG": 3152,
+      "I-ORG": 6,
+      "B-LOC": 109,
+      "I-LOC": 2,
+      "B-MISC": 118,
+      "I-MISC": 1
+    },
+    "I-ORG": {
+      "O": 49,
+      "B-PER": 1,
+      "I-PER": 8,
+      "B-ORG": 21,
+      "I-ORG": 2777,
+      "B-LOC": 6,
+      "I-LOC": 48,
+      "B-MISC": 5,
+      "I-MISC": 48
+    },
+    "B-LOC": {
+      "O": 84,
+      "B-PER": 37,
+      "I-PER": 2,
+      "B-ORG": 109,
+      "I-ORG": 1,
+      "B-LOC": 5527,
+      "I-LOC": 12,
+      "B-MISC": 128,
+      "I-MISC": 4
+    },
+    "I-LOC": {
+      "O": 40,
+      "B-PER": 0,
+      "I-PER": 0,
+      "B-ORG": 1,
+      "I-ORG": 34,
+      "B-LOC": 19,
+      "I-LOC": 2243,
+      "B-MISC": 3,
+      "I-MISC": 30
+    },
+    "B-MISC": {
+      "O": 134,
+      "B-PER": 108,
+      "I-PER": 3,
+      "B-ORG": 117,
+      "I-ORG": 5,
+      "B-LOC": 186,
+      "I-LOC": 2,
+      "B-MISC": 3573,
+      "I-MISC": 45
+    },
+    "I-MISC": {
+      "O": 139,
+      "B-PER": 15,
+      "I-PER": 15,
+      "B-ORG": 19,
+      "I-ORG": 51,
+      "B-LOC": 26,
+      "I-LOC": 22,
+      "B-MISC": 374,
+      "I-MISC": 3894
+    }
+  },
+  "examples_per_category_and_type": 0,
+  "examples": {
+    "wrong_type": {
+      "LOC": [],
+      "MISC": [],
+      "ORG": [],
+      "PER": []
+    },
+    "wrong_boundary": {
+      "LOC": [],
+      "MISC": [],
+      "ORG": [],
+      "PER": []
+    },
+    "wrong_boundary_and_type": {
+      "LOC": [],
+      "MISC": [],
+      "ORG": [],
+      "PER": []
+    },
+    "missed": {
+      "LOC": [],
+      "MISC": [],
+      "ORG": [],
+      "PER": []
+    },
+    "spurious": {
+      "LOC": [],
+      "MISC": [],
+      "ORG": [],
+      "PER": []
+    }
+  },
+  "analysis_config": {
+    "split": "validation",
+    "precision": "fp32",
+    "decoder": "bio",
+    "selected_data": {
+      "sentences": 11590,
+      "sha256": "14cbfe40afcfb0f3562f0c282f37e60242e533fb1198bf4d51aca2c566e699f9"
+    },
+    "batch_size": 16,
+    "device": "cuda",
+    "max_length": 256,
+    "python_source_sha256": "63532594a24d22faec444b6cafc7d45910238ca3b9bc09af45a7e5419fb985c5"
+  }
+}

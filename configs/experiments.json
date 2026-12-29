@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "reference_run": "xlmr_wikineural_improve_01",
+  "reference_config": {
+    "model_checkpoint": "xlm-roberta-base",
+    "dataset_id": "Babelscape/wikineural",
+    "dataset_config": "default",
+    "max_length": 256,
+    "train_limit": 10000,
+    "validation_limit": 0,
+    "epochs": 3.0,
+    "train_batch_size": 8,
+    "eval_batch_size": 16,
+    "learning_rate": 2e-05,
+    "seed": 42,
+    "device": "cuda",
+    "precision": "fp16",
+    "checkpoint_steps": 500
+  },
+  "reference_dependencies": {
+    "simple-ner": "1.2.0",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "datasets": "4.8.5",
+    "accelerate": "1.16.0",
+    "tokenizers": "0.22.2",
+    "numpy": "2.4.6"
+  },
+  "reference_train": {
+    "sentences": 10000,
+    "sha256": "04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a"
+  },
+  "reference_validation": {
+    "sentences": 11590,
+    "sha256": "14cbfe40afcfb0f3562f0c282f37e60242e533fb1198bf4d51aca2c566e699f9"
+  },
+  "reference_metrics": {
+    "LOC": {
+      "precision": 0.9084425277823851,
+      "recall": 0.9276761517615176,
+      "f1": 0.9179586021955919,
+      "support": 5904
+    },
+    "MISC": {
+      "precision": 0.8243944636678201,
+      "recall": 0.8267187161136413,
+      "f1": 0.8255549539794261,
+      "support": 4611
+    },
+    "ORG": {
+      "precision": 0.8663697104677061,
+      "recall": 0.8861047835990888,
+      "f1": 0.8761261261261262,
+      "support": 3512
+    },
+    "PER": {
+      "precision": 0.9476156069364162,
+      "recall": 0.9377904898105113,
+      "f1": 0.9426774483378256,
+      "support": 5594
+    },
+    "ALL": {
+      "precision": 0.8921186997623982,
+      "recall": 0.899393506956832,
+      "f1": 0.8957413329272625,
+      "support": 19621
+    }
+  },
+  "profiles": {
+    "control_check": {
+      "run_name": "_control_v140",
+      "kind": "decode",
+      "hypothesis": "The refactored FP32 evaluator reproduces IMPROVE-01 on identical rows.",
+      "changes": {},
+      "decoder": "argmax"
+    },
+    "improve_02": {
+      "run_name": "xlmr_wikineural_improve_02",
+      "kind": "train",
+      "hypothesis": "MISC loss weighting increases recall without unacceptable precision loss.",
+      "changes": {
+        "misc_loss_weight": 1.5
+      }
+    },
+    "improve_03": {
+      "run_name": "xlmr_wikineural_improve_03",
+      "kind": "train",
+      "hypothesis": "A five-epoch schedule with patience two may improve validation F1.",
+      "changes": {
+        "epochs": 5.0,
+        "early_stopping_patience": 2
+      }
+    },
+    "improve_04_lr_low": {
+      "run_name": "xlmr_wikineural_improve_04_lr_low",
+      "kind": "train",
+      "hypothesis": "Lower LR may stabilize adaptation.",
+      "changes": {
+        "learning_rate": 1e-05
+      }
+    },
+    "improve_04_lr_high": {
+      "run_name": "xlmr_wikineural_improve_04_lr_high",
+      "kind": "train",
+      "hypothesis": "Higher LR may increase adaptation.",
+      "changes": {
+        "learning_rate": 3e-05
+      }
+    },
+    "improve_04_warmup": {
+      "run_name": "xlmr_wikineural_improve_04_warmup",
+      "kind": "train",
+      "hypothesis": "Warmup may stabilize early optimization.",
+      "changes": {
+        "warmup_ratio": 0.1
+      }
+    },
+    "improve_04_scheduler": {
+      "run_name": "xlmr_wikineural_improve_04_scheduler",
+      "kind": "train",
+      "hypothesis": "Cosine decay may improve convergence.",
+      "changes": {
+        "scheduler": "cosine"
+      }
+    },
+    "improve_05": {
+      "run_name": "xlmr_wikineural_improve_05",
+      "kind": "train",
+      "hypothesis": "Focal loss may focus learning on difficult words.",
+      "changes": {
+        "focal_gamma": 2.0
+      }
+    },
+    "improve_06_scale": {
+      "run_name": "xlmr_wikineural_improve_06_scale",
+      "kind": "train",
+      "hypothesis": "Larger training coverage may reduce errors.",
+      "changes": {
+        "train_limit": 20000
+      }
+    },
+    "improve_06_sampling": {
+      "run_name": "xlmr_wikineural_improve_06_sampling",
+      "kind": "train",
+      "hypothesis": "Entity-aware sampling may improve MISC recall at fixed sample count.",
+      "changes": {
+        "sampling": "entity",
+        "sampling_entity": "MISC",
+        "sampling_boost": 2.0
+      }
+    },
+    "improve_06_dedup": {
+      "run_name": "xlmr_wikineural_improve_06_dedup",
+      "kind": "train",
+      "hypothesis": "Exact training-row deduplication may increase effective diversity.",
+      "changes": {
+        "sampling": "deduplicated"
+      }
+    },
+    "improve_07": {
+      "run_name": "xlmr_wikineural_improve_07",
+      "kind": "decode",
+      "hypothesis": "Constrained BIO decoding may correct illegal transitions.",
+      "changes": {},
+      "decoder": "bio"
+    },
+    "improve_08": {
+      "run_name": "xlmr_wikineural_improve_08",
+      "kind": "crf",
+      "hypothesis": "A learned transition model on frozen emissions may improve entity spans.",
+      "changes": {},
+      "decoder": "crf",
+      "crf": {
+        "epochs": 3,
+        "batch_size": 32,
+        "learning_rate": 0.05
+      }
+    },
+    "improve_09": {
+      "run_name": "xlmr_wikineural_improve_09",
+      "kind": "train",
+      "hypothesis": "LoRA may achieve comparable quality with fewer trainable parameters.",
+      "changes": {
+        "lora_rank": 8,
+        "lora_alpha": 16
+      }
+    },
+    "improve_10_bert": {
+      "run_name": "wikineural_improve_10_bert",
+      "kind": "train",
+      "hypothesis": "Compare an English encoder under the fixed training configuration.",
+      "changes": {
+        "model_checkpoint": "bert-base-cased"
+      }
+    },
+    "improve_10_roberta": {
+      "run_name": "wikineural_improve_10_roberta",
+      "kind": "train",
+      "hypothesis": "Compare an English encoder under the fixed training configuration.",
+      "changes": {
+        "model_checkpoint": "roberta-base"
+      }
+    },
+    "improve_10_deberta": {
+      "run_name": "wikineural_improve_10_deberta",
+      "kind": "train",
+      "hypothesis": "Compare an English encoder under the fixed training configuration.",
+      "changes": {
+        "model_checkpoint": "microsoft/deberta-v3-base"
+      }
+    },
+    "improve_10_distilbert": {
+      "run_name": "wikineural_improve_10_distilbert",
+      "kind": "train",
+      "hypothesis": "Compare an English encoder under the fixed training configuration.",
+      "changes": {
+        "model_checkpoint": "distilbert-base-cased"
+      }
+    },
+    "improve_11": {
+      "run_name": "xlmr_wikineural_improve_11",
+      "kind": "optimize",
+      "hypothesis": "Measure FP16 parity and throughput on fixed validation rows.",
+      "changes": {}
+    },
+    "improve_11_int8": {
+      "run_name": "xlmr_wikineural_improve_11_int8",
+      "kind": "int8",
+      "hypothesis": "Measure CPU dynamic INT8 parity and throughput.",
+      "changes": {}
+    },
+    "improve_10_deberta_scale": {
+      "run_name": "wikineural_improve_10_deberta_scale",
+      "kind": "train",
+      "hypothesis": "After the architecture comparison, doubling the training coverage may improve the leading DeBERTa configuration.",
+      "changes": {
+        "model_checkpoint": "microsoft/deberta-v3-base",
+        "train_limit": 20000
+      }
+    }
+  },
+  "notes": "Changes are relative to the immutable IMPROVE-01 control. Measured results are recorded separately. The optional DeBERTa scaling profile was registered after IMPROVE-10, before its own execution.",
+  "reference_model_weights": {
+    "bytes": 1109863956,
+    "sha256": "68ed1f82d2aac53c816fdd427d232e1bb85567248c5d43706d20f08f9611cdff"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "runs": [
+    {
+      "device": "cuda",
+      "precision": "fp32",
+      "batch_size": 16,
+      "sentences_processed": 1800,
+      "seconds": 6.128199011996912,
+      "sentences_per_second": 293.72414252151685,
+      "batch_p50_ms": 55.39712899985716,
+      "batch_p95_ms": 69.76836264987013,
+      "amortized_ms_per_sentence": 3.4045550066649515
+    },
+    {
+      "device": "cuda",
+      "precision": "fp16",
+      "batch_size": 16,
+      "sentences_processed": 1800,
+      "seconds": 2.036590516000615,
+      "sentences_per_second": 883.8301002868151,
+      "batch_p50_ms": 17.80025150014808,
+      "batch_p95_ms": 21.237176399836244,
+      "amortized_ms_per_sentence": 1.1314391755558972
+    }
+  ],
+  "mixed_precision_speedup": 3.0090481929726627,
+  "selected_data": {
+    "sentences": 600,
+    "sha256": "0ddb9941975a40ba1c992bfc74ffda7d57585a0c6bdb89298ecada8818240f12"
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "experiment": "DIAG-01",
+  "model_run": "xlmr_wikineural_baseline_recovered_01",
+  "export_session_utc": "20261225T102917218511Z",
+  "source_archive_sha256": "1b9b5ad18f5788296d94ae5716ef64005c9290330748a6d86c68b91498968ce2",
+  "evidence_scope": "User-provided Colab report, aggregate data and metadata only; raw dataset examples omitted.",
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "gpu": "Tesla T4",
+    "gpu_memory_gib": 14.56317138671875,
+    "cuda_available": true,
+    "cuda": "13.0",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "datasets": "4.8.5",
+    "accelerate": "1.16.0",
+    "simple_ner": "1.2.0",
+    "source_sha256": "13b1fb8a168276c21d4144f3a74786303ccaf7462f2aac0e38c195b5e2b0a86a",
+    "session_id": "20261225T102917218511Z",
+    "profile": "baseline",
+    "run_mode": "analyze",
+    "evaluation_batch_size": 16,
+    "test_limit": 0,
+    "benchmark_batch_size": 16,
+    "benchmark_limit": 600,
+    "benchmark_repeats": 3,
+    "benchmark_seed": 42,
+    "analysis_split": "validation",
+    "analysis_limit": 0,
+    "analysis_batch_size": 16,
+    "analysis_max_examples": 5,
+    "analysis_seed": 42
+  },
+  "analysis_config": {
+    "dataset_id": "Babelscape/wikineural",
+    "dataset_config": "default",
+    "split": "validation",
+    "limit": 0,
+    "seed": 42,
+    "batch_size": 16,
+    "device": "cuda",
+    "precision": "fp32",
+    "max_length": 256,
+    "selected_data": {
+      "sentences": 11590,
+      "sha256": "14cbfe40afcfb0f3562f0c282f37e60242e533fb1198bf4d51aca2c566e699f9"
+    },
+    "python_source_sha256": "ccb4397ad2ac6c8458a79ba123bfd86c8aefdae87777e61bc3a88ab6e24659aa"
+  },
+  "sentences": 11590,
+  "words": 267839,
+  "sentences_with_entity_errors": 2287,
+  "metrics": {
+    "LOC": {
+      "precision": 0.9138020383485922,
+      "recall": 0.8960027100271003,
+      "f1": 0.9048148464893526,
+      "support": 5904
+    },
+    "MISC": {
+      "precision": 0.7695099818511797,
+      "recall": 0.8275862068965517,
+      "f1": 0.7974921630094044,
+      "support": 4611
+    },
+    "ORG": {
+      "precision": 0.8406040268456376,
+      "recall": 0.8559225512528473,
+      "f1": 0.8481941309255078,
+      "support": 3512
+    },
+    "PER": {
+      "precision": 0.9301745635910225,
+      "recall": 0.9335001787629603,
+      "f1": 0.9318344039971449,
+      "support": 5594
+    },
+    "ALL": {
+      "precision": 0.8693951248871502,
+      "recall": 0.8834412109474542,
+      "f1": 0.8763618898354356,
+      "support": 19621
+    }
+  },
+  "exact_counts": {
+    "true_positive": 17334,
+    "false_positive": 2604,
+    "false_negative": 2287,
+    "gold_support": 19621,
+    "predicted_count": 19938
+  },
+  "per_type_counts": {
+    "LOC": {
+      "true_positive": 5290,
+      "false_positive": 499,
+      "false_negative": 614,
+      "gold_errors": {
+        "wrong_type": 422,
+        "wrong_boundary": 83,
+        "wrong_boundary_and_type": 16,
+        "missed": 93,
+        "spurious": 0
+      },
+      "predicted_errors": {
+        "wrong_type": 285,
+        "wrong_boundary": 83,
+        "wrong_boundary_and_type": 17,
+        "missed": 0,
+        "spurious": 114
+      },
+      "gold_support": 5904,
+      "predicted_count": 5789
+    },
+    "MISC": {
+      "true_positive": 3816,
+      "false_positive": 1143,
+      "false_negative": 795,
+      "gold_errors": {
+        "wrong_type": 404,
+        "wrong_boundary": 165,
+        "wrong_boundary_and_type": 27,
+        "missed": 199,
+        "spurious": 0
+      },
+      "predicted_errors": {
+        "wrong_type": 558,
+        "wrong_boundary": 165,
+        "wrong_boundary_and_type": 45,
+        "missed": 0,
+        "spurious": 375
+      },
+      "gold_support": 4611,
+      "predicted_count": 4959
+    },
+    "ORG": {
+      "true_positive": 3006,
+      "false_positive": 570,
+      "false_negative": 506,
+      "gold_errors": {
+        "wrong_type": 334,
+        "wrong_boundary": 72,
+        "wrong_boundary_and_type": 35,
+        "missed": 65,
+        "spurious": 0
+      },
+      "predicted_errors": {
+        "wrong_type": 352,
+        "wrong_boundary": 72,
+        "wrong_boundary_and_type": 20,
+        "missed": 0,
+        "spurious": 126
+      },
+      "gold_support": 3512,
+      "predicted_count": 3576
+    },
+    "PER": {
+      "true_positive": 5222,
+      "false_positive": 392,
+      "false_negative": 372,
+      "gold_errors": {
+        "wrong_type": 302,
+        "wrong_boundary": 36,
+        "wrong_boundary_and_type": 12,
+        "missed": 22,
+        "spurious": 0
+      },
+      "predicted_errors": {
+        "wrong_type": 267,
+        "wrong_boundary": 36,
+        "wrong_boundary_and_type": 8,
+        "missed": 0,
+        "spurious": 81
+      },
+      "gold_support": 5594,
+      "predicted_count": 5614
+    }
+  },
+  "alignment_counts": {
+    "exact": 17334,
+    "wrong_type": 1462,
+    "wrong_boundary": 356,
+    "wrong_boundary_and_type": 90,
+    "missed": 379,
+    "spurious": 696
+  },
+  "diagnostic_error_events": 2983,
+  "span_alignment_matrix": {
+    "LOC": {
+      "LOC": 5373,
+      "MISC": 226,
+      "ORG": 141,
+      "PER": 71,
+      "NONE": 93
+    },
+    "MISC": {
+      "LOC": 146,
+      "MISC": 3981,
+      "ORG": 153,
+      "PER": 132,
+      "NONE": 199
+    },
+    "ORG": {
+      "LOC": 98,
+      "MISC": 199,
+      "ORG": 3078,
+      "PER": 72,
+      "NONE": 65
+    },
+    "PER": {
+      "LOC": 58,
+      "MISC": 178,
+      "ORG": 78,
+      "PER": 5258,
+      "NONE": 22
+    },
+    "NONE": {
+      "LOC": 114,
+      "MISC": 375,
+      "ORG": 126,
+      "PER": 81,
+      "NONE": 0
+    }
+  },
+  "bio_word_confusion_matrix": {
+    "O": {
+      "O": 233944,
+      "B-PER": 71,
+      "I-PER": 3,
+      "B-ORG": 78,
+      "I-ORG": 25,
+      "B-LOC": 75,
+      "I-LOC": 22,
+      "B-MISC": 353,
+      "I-MISC": 91
+    },
+    "B-PER": {
+      "O": 24,
+      "B-PER": 5232,
+      "I-PER": 19,
+      "B-ORG": 80,
+      "I-ORG": 1,
+      "B-LOC": 58,
+      "I-LOC": 0,
+      "B-MISC": 169,
+      "I-MISC": 10
+    },
+    "I-PER": {
+      "O": 15,
+      "B-PER": 9,
+      "I-PER": 4037,
+      "B-ORG": 0,
+      "I-ORG": 21,
+      "B-LOC": 1,
+      "I-LOC": 2,
+      "B-MISC": 0,
+      "I-MISC": 22
+    },
+    "B-ORG": {
+      "O": 73,
+      "B-PER": 72,
+      "I-PER": 1,
+      "B-ORG": 3041,
+      "I-ORG": 23,
+      "B-LOC": 104,
+      "I-LOC": 1,
+      "B-MISC": 191,
+      "I-MISC": 6
+    },
+    "I-ORG": {
+      "O": 50,
+      "B-PER": 1,
+      "I-PER": 20,
+      "B-ORG": 19,
+      "I-ORG": 2697,
+      "B-LOC": 5,
+      "I-LOC": 70,
+      "B-MISC": 2,
+      "I-MISC": 99
+    },
+    "B-LOC": {
+      "O": 94,
+      "B-PER": 67,
+      "I-PER": 5,
+      "B-ORG": 149,
+      "I-ORG": 2,
+      "B-LOC": 5342,
+      "I-LOC": 19,
+      "B-MISC": 219,
+      "I-MISC": 7
+    },
+    "I-LOC": {
+      "O": 47,
+      "B-PER": 3,
+      "I-PER": 2,
+      "B-ORG": 0,
+      "I-ORG": 66,
+      "B-LOC": 23,
+      "I-LOC": 2179,
+      "B-MISC": 4,
+      "I-MISC": 46
+    },
+    "B-MISC": {
+      "O": 116,
+      "B-PER": 125,
+      "I-PER": 3,
+      "B-ORG": 146,
+      "I-ORG": 6,
+      "B-LOC": 130,
+      "I-LOC": 4,
+      "B-MISC": 3578,
+      "I-MISC": 65
+    },
+    "I-MISC": {
+      "O": 182,
+      "B-PER": 13,
+      "I-PER": 11,
+      "B-ORG": 20,
+      "I-ORG": 68,
+      "B-LOC": 17,
+      "I-LOC": 18,
+      "B-MISC": 348,
+      "I-MISC": 3878
+    }
+  },
+  "notes": [
+    "FP32 inference; no retraining. Comparable development baseline, distinct from original FP16 Trainer validation and held-out evaluation.",
+    "Each paired nonexact alignment contributes both one FP and one FN, whereas the diagnostic event count includes that pair once.",
+    "Manual review of bounded examples suggests semantic/annotation ambiguity as well as genuine classification and boundary errors; frequency of ambiguity is not established.",
+    "The model bytes and independent inference are not included in the report."
+  ]
+}

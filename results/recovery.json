@@ -1,0 +1,122 @@
+{
+  "experiment": "xlmr_wikineural_baseline_recovered_01",
+  "original_experiment": "xlmr_wikineural_baseline_01",
+  "export_session_utc": "20261225T093806368454Z",
+  "source_archive_sha256": "0bddb086bde28ea75126dba8c61e2ced63ce51236d6d2a4bac022b2848b01297",
+  "evidence_scope": "User-provided Colab recovery report; metadata only, no model weights or independent GPU score recomputation.",
+  "recovery_mode": "local_disk_resume",
+  "original_checkpoint": "checkpoint-375",
+  "resumed_from_step": 375,
+  "global_step": 1125,
+  "max_steps": 1125,
+  "best_global_step": 1125,
+  "best_metric": 0.8762039588441995,
+  "completed_additional_steps": 750,
+  "training_configuration": {
+    "model_checkpoint": "xlm-roberta-base",
+    "dataset_id": "Babelscape/wikineural",
+    "dataset_config": "default",
+    "max_length": 256,
+    "train_limit": 3000,
+    "validation_limit": 0,
+    "epochs": 3.0,
+    "train_batch_size": 8,
+    "eval_batch_size": 16,
+    "learning_rate": 2e-05,
+    "seed": 42,
+    "device": "cuda",
+    "precision": "fp16",
+    "checkpoint_steps": 500,
+    "language": "en",
+    "train_sentences": 3000,
+    "validation_sentences": 11590,
+    "resumed_from_step": 375
+  },
+  "environment": {
+    "python": "3.13.18",
+    "gpu": "Tesla T4",
+    "cuda": "13.0",
+    "dependencies": {
+      "simple-ner": "1.1.0",
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.6",
+      "datasets": "4.8.5",
+      "accelerate": "1.16.0",
+      "tokenizers": "0.22.2",
+      "numpy": "2.4.6"
+    }
+  },
+  "python_source_sha256": "1a3c5428d2180afde63ea80f36968d91469045159d300c132dbace1ea19ddbfb",
+  "train_data": {
+    "sentences": 3000,
+    "sha256": "716f9350bff0339ca12b48517a3a1e98c39063f0773e8ffd3cd37b2dbdcba508"
+  },
+  "validation_data": {
+    "sentences": 11590,
+    "sha256": "14cbfe40afcfb0f3562f0c282f37e60242e533fb1198bf4d51aca2c566e699f9"
+  },
+  "validation_history": [
+    {
+      "epoch": 1.0,
+      "eval_f1": 0.8337147215865752,
+      "eval_loss": 0.06992402672767639,
+      "eval_precision": 0.8318534679588006,
+      "eval_recall": 0.8355843229193212,
+      "eval_runtime": 16.4769,
+      "eval_samples_per_second": 703.407,
+      "eval_steps_per_second": 44.001,
+      "step": 375
+    },
+    {
+      "epoch": 2.0,
+      "eval_f1": 0.8670070262346459,
+      "eval_loss": 0.05980268865823746,
+      "eval_precision": 0.8599649034845827,
+      "eval_recall": 0.8741654349931196,
+      "eval_runtime": 17.1771,
+      "eval_samples_per_second": 674.736,
+      "eval_steps_per_second": 42.207,
+      "step": 750
+    },
+    {
+      "epoch": 3.0,
+      "eval_f1": 0.8762039588441995,
+      "eval_loss": 0.06083391234278679,
+      "eval_precision": 0.8692817014446228,
+      "eval_recall": 0.8832373477396667,
+      "eval_runtime": 17.0977,
+      "eval_samples_per_second": 677.871,
+      "eval_steps_per_second": 42.403,
+      "step": 1125
+    }
+  ],
+  "validation_metrics": {
+    "eval_loss": 0.06083391234278679,
+    "eval_precision": 0.8692817014446228,
+    "eval_recall": 0.8832373477396667,
+    "eval_f1": 0.8762039588441995,
+    "eval_runtime": 16.4701,
+    "eval_samples_per_second": 703.699,
+    "eval_steps_per_second": 44.019,
+    "epoch": 3.0
+  },
+  "resumed_training_summary": {
+    "epoch": 3.0,
+    "step": 1125,
+    "total_flos": 282761398464624.0,
+    "train_loss": 0.02986883036295573,
+    "train_runtime": 240.0905,
+    "train_samples_per_second": 37.486,
+    "train_steps_per_second": 4.686
+  },
+  "model_safetensors_sha256_reported": "f72e077db484dde78fb8893b31fbc328b9d324aab31074353b67990e32240979",
+  "original_validation_quality_matches_at_all_three_epochs": true,
+  "weight_equivalence_to_original": "Not established; original exported weights unavailable.",
+  "test_evaluation": null,
+  "benchmark": null,
+  "notes": [
+    "Original run remains historical evidence. Recovery used local checkpoints and exported final model and metadata to a separate Drive run.",
+    "Reported Trainer training runtime, loss and throughput from the resumed segment are not full-run measurements; do not compare directly with the original run.",
+    "Analyze the recovered model on full validation using v1.2.0 FP32 inference before selecting improvements. Keep held-out test evaluation reserved for the frozen comparison."
+  ]
+}

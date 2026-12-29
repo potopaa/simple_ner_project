@@ -1,0 +1,29 @@
+{
+  "selected_train": {
+    "sentences": 20000,
+    "sha256": "078e2c3ddfe10c89aa5cfa4570b1a05d7e68e443a00fc39810618ca9e1fcbf62"
+  },
+  "validation": {
+    "sentences": 11590,
+    "sha256": "14cbfe40afcfb0f3562f0c282f37e60242e533fb1198bf4d51aca2c566e699f9"
+  },
+  "train_audit": {
+    "sentences": 20000,
+    "unique_token_sequences": 20000,
+    "exact_duplicate_rows": 0,
+    "conflicting_label_groups": 0,
+    "invalid_bio_transitions": 814,
+    "tag_counts": {
+      "B-LOC": 11943,
+      "B-MISC": 7629,
+      "B-ORG": 5297,
+      "B-PER": 8754,
+      "I-LOC": 3974,
+      "I-MISC": 7040,
+      "I-ORG": 4561,
+      "I-PER": 6502,
+      "O": 417974
+    }
+  },
+  "validation_overlap": 0
+}

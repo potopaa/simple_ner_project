@@ -1,0 +1,33 @@
+{
+  "approved": false,
+  "models": [
+    {
+      "label": "baseline",
+      "run_name": "xlmr_wikineural_baseline_recovered_01",
+      "weights": {
+        "bytes": 1109863956,
+        "sha256": "f72e077db484dde78fb8893b31fbc328b9d324aab31074353b67990e32240979"
+      },
+      "decoder": "argmax"
+    },
+    {
+      "label": "improve_01",
+      "run_name": "xlmr_wikineural_improve_01",
+      "weights": {
+        "bytes": 1109863956,
+        "sha256": "68ed1f82d2aac53c816fdd427d232e1bb85567248c5d43706d20f08f9611cdff"
+      },
+      "decoder": "argmax"
+    },
+    {
+      "label": "selected",
+      "run_name": "wikineural_improve_10_deberta",
+      "weights": {
+        "bytes": 735378268,
+        "sha256": "3369bf0a7547dd43887bc05e9fe62c1c51af1827cd93b9cc2269bc54efac3a39"
+      },
+      "decoder": "argmax"
+    }
+  ],
+  "selection_note": "Review validation reports and set approved to true only after selection."
+}

@@ -1,0 +1,5 @@
+{
+  "global_step": 7503,
+  "resumed_from_step": 0,
+  "model": "/content/simple_ner_v140/runs/xlmr_wikineural_improve_06_scale/model"
+}

@@ -1,0 +1,188 @@
+{
+  "experiment": "xlmr_wikineural_baseline_01",
+  "scope": "3,000 seeded training sentences; complete English validation and test splits",
+  "export_session_utc": "20261225T083012038386Z",
+  "source_archive_sha256": "ef5be49b63e3d3aa01f571c40c4bd3d1012738006f8b4f5c5a8c2693ccf0d733",
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "gpu": "Tesla T4",
+    "gpu_memory_gib": 14.56317138671875,
+    "cuda_available": true,
+    "cuda": "13.0",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "datasets": "4.8.5",
+    "accelerate": "1.16.0",
+    "simple_ner": "1.1.0",
+    "source_sha256": "61148be0f044e0150eed832250a809db42b6f277ab6754fcb8720db3d1c8dcf0",
+    "session_id": "20261225T083012038386Z",
+    "profile": "baseline",
+    "run_mode": "new",
+    "evaluation_batch_size": 16,
+    "test_limit": 0,
+    "benchmark_batch_size": 16,
+    "benchmark_limit": 600,
+    "benchmark_repeats": 3,
+    "benchmark_seed": 42,
+    "evaluation_seed": 42
+  },
+  "training_configuration": {
+    "model_checkpoint": "xlm-roberta-base",
+    "dataset_id": "Babelscape/wikineural",
+    "dataset_config": "default",
+    "max_length": 256,
+    "train_limit": 3000,
+    "validation_limit": 0,
+    "epochs": 3.0,
+    "train_batch_size": 8,
+    "eval_batch_size": 16,
+    "learning_rate": 2e-05,
+    "seed": 42,
+    "device": "cuda",
+    "precision": "fp16",
+    "checkpoint_steps": 500,
+    "language": "en",
+    "train_sentences": 3000,
+    "validation_sentences": 11590,
+    "resumed_from_step": 0
+  },
+  "training_dependencies": {
+    "simple-ner": "1.1.0",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "datasets": "4.8.5",
+    "accelerate": "1.16.0",
+    "tokenizers": "0.22.2",
+    "numpy": "2.4.6"
+  },
+  "python_source_sha256": "1a3c5428d2180afde63ea80f36968d91469045159d300c132dbace1ea19ddbfb",
+  "train_data": {
+    "sentences": 3000,
+    "sha256": "716f9350bff0339ca12b48517a3a1e98c39063f0773e8ffd3cd37b2dbdcba508"
+  },
+  "validation_data": {
+    "sentences": 11590,
+    "sha256": "14cbfe40afcfb0f3562f0c282f37e60242e533fb1198bf4d51aca2c566e699f9"
+  },
+  "training_summary": {
+    "epoch": 3.0,
+    "step": 1125,
+    "total_flos": 282761398464624.0,
+    "train_loss": 0.10466555913289388,
+    "train_runtime": 696.8232,
+    "train_samples_per_second": 12.916,
+    "train_steps_per_second": 1.614
+  },
+  "best_global_step": 1125,
+  "global_step": 1125,
+  "max_steps": 1125,
+  "validation_history": [
+    {
+      "epoch": 1.0,
+      "eval_f1": 0.8337147215865752,
+      "eval_loss": 0.06992402672767639,
+      "eval_precision": 0.8318534679588006,
+      "eval_recall": 0.8355843229193212,
+      "eval_runtime": 16.4769,
+      "eval_samples_per_second": 703.407,
+      "eval_steps_per_second": 44.001,
+      "step": 375
+    },
+    {
+      "epoch": 2.0,
+      "eval_f1": 0.8670070262346459,
+      "eval_loss": 0.05980268865823746,
+      "eval_precision": 0.8599649034845827,
+      "eval_recall": 0.8741654349931196,
+      "eval_runtime": 26.8423,
+      "eval_samples_per_second": 431.782,
+      "eval_steps_per_second": 27.01,
+      "step": 750
+    },
+    {
+      "epoch": 3.0,
+      "eval_f1": 0.8762039588441995,
+      "eval_loss": 0.06083391234278679,
+      "eval_precision": 0.8692817014446228,
+      "eval_recall": 0.8832373477396667,
+      "eval_runtime": 22.4836,
+      "eval_samples_per_second": 515.488,
+      "eval_steps_per_second": 32.246,
+      "step": 1125
+    }
+  ],
+  "validation_metrics": {
+    "eval_loss": 0.06083391234278679,
+    "eval_precision": 0.8692817014446228,
+    "eval_recall": 0.8832373477396667,
+    "eval_f1": 0.8762039588441995,
+    "eval_runtime": 20.9728,
+    "eval_samples_per_second": 552.62,
+    "eval_steps_per_second": 34.569,
+    "epoch": 3.0
+  },
+  "test_evaluation": {
+    "sentences": 11597,
+    "words": 267155,
+    "metrics": {
+      "LOC": {
+        "precision": 0.919605077574048,
+        "recall": 0.8759026028547439,
+        "f1": 0.8972219833146986,
+        "support": 5955
+      },
+      "MISC": {
+        "precision": 0.7730457227138643,
+        "recall": 0.8284923928077456,
+        "f1": 0.7998092513113974,
+        "support": 5061
+      },
+      "ORG": {
+        "precision": 0.8521367521367521,
+        "recall": 0.8672078863438678,
+        "f1": 0.8596062652679982,
+        "support": 3449
+      },
+      "PER": {
+        "precision": 0.9244109330819981,
+        "recall": 0.9412667946257197,
+        "f1": 0.9327627199239181,
+        "support": 5210
+      },
+      "ALL": {
+        "precision": 0.8690673497061926,
+        "recall": 0.8794917407878018,
+        "f1": 0.8742484716819078,
+        "support": 19675
+      }
+    }
+  },
+  "benchmark": {
+    "runs": [
+      {
+        "device": "cuda",
+        "precision": "fp32",
+        "batch_size": 16,
+        "sentences_processed": 1800,
+        "seconds": 7.020815164997202,
+        "sentences_per_second": 256.38048541343665,
+        "batch_p50_ms": 59.10216799998125,
+        "batch_p95_ms": 85.08665400011067,
+        "amortized_ms_per_sentence": 3.90045286944289
+      },
+      {
+        "device": "cuda",
+        "precision": "fp16",
+        "batch_size": 16,
+        "sentences_processed": 1800,
+        "seconds": 2.6919375179982126,
+        "sentences_per_second": 668.6633653141109,
+        "batch_p50_ms": 22.97011450013997,
+        "batch_p95_ms": 30.426071100032452,
+        "amortized_ms_per_sentence": 1.4955208433323404
+      }
+    ],
+    "mixed_precision_speedup": 2.6080899419307633
+  }
+}

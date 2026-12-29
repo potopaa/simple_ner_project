@@ -1,0 +1,8 @@
+{
+  "f1_delta": 0.0,
+  "throughput_speedup": 3.0090481929726627,
+  "criteria": {
+    "f1_drop_at_most_0_5pp": true,
+    "speedup_at_least_10pct": true
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "profile_id": "improve_10_deberta",
+  "profile": {
+    "run_name": "wikineural_improve_10_deberta_seed43",
+    "kind": "train",
+    "hypothesis": "Compare an English encoder under the fixed training configuration.",
+    "changes": {
+      "model_checkpoint": "microsoft/deberta-v3-base",
+      "seed": 43,
+      "sample_seed": 42
+    }
+  },
+  "resolved_config": {
+    "model_checkpoint": "microsoft/deberta-v3-base",
+    "output_dir": "/content/simple_ner_v140/runs/wikineural_improve_10_deberta_seed43",
+    "dataset_id": "Babelscape/wikineural",
+    "dataset_config": "default",
+    "max_length": 256,
+    "train_limit": 10000,
+    "validation_limit": 0,
+    "epochs": 3.0,
+    "train_batch_size": 8,
+    "eval_batch_size": 16,
+    "learning_rate": 2e-05,
+    "seed": 43,
+    "device": "cuda",
+    "precision": "fp16",
+    "checkpoint_steps": 500,
+    "misc_loss_weight": 1.0,
+    "focal_gamma": 0.0,
+    "scheduler": "linear",
+    "warmup_ratio": 0.0,
+    "weight_decay": 0.01,
+    "early_stopping_patience": 0,
+    "sampling": "random",
+    "sampling_entity": "MISC",
+    "sampling_boost": 2.0,
+    "lora_rank": 0,
+    "lora_alpha": 16,
+    "sample_seed": 42
+  },
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "device": "cuda",
+    "gpu": "Tesla T4",
+    "cuda": "13.0",
+    "dependencies": {
+      "simple-ner": "1.4.0",
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.6",
+      "datasets": "4.8.5",
+      "accelerate": "1.16.0",
+      "tokenizers": "0.22.2",
+      "numpy": "2.4.6",
+      "peft": "0.22.0"
+    },
+    "python_source_sha256": "63532594a24d22faec444b6cafc7d45910238ca3b9bc09af45a7e5419fb985c5"
+  },
+  "preflight": "passed",
+  "model": "/content/drive/MyDrive/NER/simple_ner_runs/wikineural_improve_10_deberta_seed43/model",
+  "model_weights": {
+    "bytes": 735378268,
+    "sha256": "c21498cb63523aed4a4b85785323da278c2907c4bbef43c4bf56c5f73211ffbb"
+  }
+}

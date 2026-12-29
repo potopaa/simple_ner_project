@@ -1,0 +1,5 @@
+{
+  "global_step": 3750,
+  "resumed_from_step": 0,
+  "model": "/content/simple_ner_v140/runs/wikineural_improve_10_deberta/model"
+}

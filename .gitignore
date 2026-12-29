@@ -1,0 +1,38 @@
+# Python environments, packages, and caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Local secrets: commit only the blank example
+.env
+.env.*
+!.env.example
+
+# Training artifacts, model weights and caches
+artifacts/
+checkpoint-*/
+*.safetensors
+*.pt
+*.pth
+*.bin
+.cache/
+.ipynb_checkpoints/
+
+# Local editor and OS files
+.idea/
+.vscode/
+.DS_Store
+
+# Private runs, reports, and local distribution archives
+simple_ner_runs/
+simple_ner_reproductions/
+*.zip
+*.log
+
+__MACOSX/
+._*

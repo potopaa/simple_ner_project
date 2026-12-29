@@ -1,0 +1,78 @@
+{
+  "experiment": "IMPROVE-02",
+  "status": "authorized_pending_colab",
+  "reference": "IMPROVE-01",
+  "model_run": "xlmr_wikineural_improve_02",
+  "python_source_sha256": "739b61841d527c75594ee63d229d1dd4000810d9af36c7b3af33cd55896a9f62",
+  "training_configuration": {
+    "model_checkpoint": "xlm-roberta-base",
+    "dataset_id": "Babelscape/wikineural",
+    "dataset_config": "default",
+    "max_length": 256,
+    "train_limit": 10000,
+    "validation_limit": 0,
+    "epochs": 3.0,
+    "train_batch_size": 8,
+    "eval_batch_size": 16,
+    "learning_rate": 2e-05,
+    "seed": 42,
+    "device": "cuda",
+    "precision": "fp16",
+    "checkpoint_steps": 500,
+    "misc_loss_weight": 1.5
+  },
+  "training_data": {
+    "sentences": 10000,
+    "sha256": "04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a"
+  },
+  "validation_data": {
+    "sentences": 11590,
+    "sha256": "14cbfe40afcfb0f3562f0c282f37e60242e533fb1198bf4d51aca2c566e699f9"
+  },
+  "expected_optimizer_steps": 3753,
+  "reference_metrics": {
+    "LOC": {
+      "precision": 0.9084425277823851,
+      "recall": 0.9276761517615176,
+      "f1": 0.9179586021955919,
+      "support": 5904
+    },
+    "MISC": {
+      "precision": 0.8243944636678201,
+      "recall": 0.8267187161136413,
+      "f1": 0.8255549539794261,
+      "support": 4611
+    },
+    "ORG": {
+      "precision": 0.8663697104677061,
+      "recall": 0.8861047835990888,
+      "f1": 0.8761261261261262,
+      "support": 3512
+    },
+    "PER": {
+      "precision": 0.9476156069364162,
+      "recall": 0.9377904898105113,
+      "f1": 0.9426774483378256,
+      "support": 5594
+    },
+    "ALL": {
+      "precision": 0.8921186997623982,
+      "recall": 0.899393506956832,
+      "f1": 0.8957413329272625,
+      "support": 19621
+    }
+  },
+  "reference_misc_to_loc_alignments": 207,
+  "targets": {
+    "misc_recall_min": 0.8367187161136413,
+    "misc_precision_min": 0.8143944636678201,
+    "misc_f1_min": 0.8255549539794261,
+    "misc_to_loc_alignments_max": 206,
+    "micro_f1_min": 0.9007413329272626,
+    "other_type_f1_max_drop": 0.01
+  },
+  "decision_rule": "All criteria must pass to become the leading candidate; otherwise IMPROVE-01 remains the leading candidate. Report actual results in either case.",
+  "validation_metrics": null,
+  "test_evaluation": null,
+  "benchmark": null
+}

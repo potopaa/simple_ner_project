@@ -1,0 +1,49 @@
+{
+  "run_name": "xlmr_wikineural_improve_09",
+  "files": {
+    "model/config.json": {
+      "bytes": 1015,
+      "sha256": "2eb50e2c571aaf0483a0fb34c1e5c044d42ffb15c56595ecc45c12587565c3a9"
+    },
+    "model/model.safetensors": {
+      "bytes": 1109863956,
+      "sha256": "7bf29436b4b410ea31cb4bcf79a953349d2ab507e7079b2246833802cf21c57b"
+    },
+    "model/ner_config.json": {
+      "bytes": 916,
+      "sha256": "9958bbf2f522a7712a77e0fae72963f70471621cc4bc5d76f509577aaa56ab57"
+    },
+    "model/sentencepiece.bpe.model": {
+      "bytes": 5069051,
+      "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865"
+    },
+    "model/special_tokens_map.json": {
+      "bytes": 280,
+      "sha256": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f"
+    },
+    "model/tokenizer.json": {
+      "bytes": 17082832,
+      "sha256": "d0091a328b3441d754e481db5a390d7f3b8dabc6016869fd13ba350d23ddc4cd"
+    },
+    "model/tokenizer_config.json": {
+      "bytes": 1178,
+      "sha256": "ccf223ba3d5b3cc7fa6c3bf451f3bb40557a5c92b0aa33f63d17802ff1a96fd9"
+    },
+    "run_complete.json": {
+      "bytes": 129,
+      "sha256": "d9de9fabce906bdbaa8c33e98bcd9555b40461df6757136bbd25ab5e3ba58b9b"
+    },
+    "run_config.json": {
+      "bytes": 1410,
+      "sha256": "ab0b1913ca34e2ddcc99e6ed795e392a9d8747787390548b6923e85f7b0c027f"
+    },
+    "trainer_state.json": {
+      "bytes": 3645,
+      "sha256": "d89fad17b21d9483e10e18685619cdda7dc3dcadfe0cfb164557c83f61ed8c0e"
+    },
+    "validation_metrics.json": {
+      "bytes": 266,
+      "sha256": "939a0b324b5e3b1b252f4c47021e149e9bf67086b3817d857a53235359cdfb7b"
+    }
+  }
+}

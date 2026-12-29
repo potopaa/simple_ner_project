@@ -1,0 +1,207 @@
+{
+  "test_data": {
+    "sentences": 11597,
+    "sha256": "60dfa9ac2ce961528b7a17e2c8be1349b28fe25ae74f783fe28d0c71d792b830"
+  },
+  "benchmark_data": {
+    "sentences": 600,
+    "sha256": "e5c3df452f73fc42ce9d9013ac149abed0ea7c0f6007bd204e30c69c11b9b6e3"
+  },
+  "models": {
+    "baseline": {
+      "test": {
+        "sentences": 11597,
+        "words": 267155,
+        "metrics": {
+          "LOC": {
+            "precision": 0.919605077574048,
+            "recall": 0.8759026028547439,
+            "f1": 0.8972219833146986,
+            "support": 5955
+          },
+          "MISC": {
+            "precision": 0.7730457227138643,
+            "recall": 0.8284923928077456,
+            "f1": 0.7998092513113974,
+            "support": 5061
+          },
+          "ORG": {
+            "precision": 0.8521367521367521,
+            "recall": 0.8672078863438678,
+            "f1": 0.8596062652679982,
+            "support": 3449
+          },
+          "PER": {
+            "precision": 0.9244109330819981,
+            "recall": 0.9412667946257197,
+            "f1": 0.9327627199239181,
+            "support": 5210
+          },
+          "ALL": {
+            "precision": 0.8690673497061926,
+            "recall": 0.8794917407878018,
+            "f1": 0.8742484716819078,
+            "support": 19675
+          }
+        }
+      },
+      "benchmark": {
+        "runs": [
+          {
+            "device": "cuda",
+            "precision": "fp32",
+            "batch_size": 16,
+            "sentences_processed": 1800,
+            "seconds": 6.793972681999094,
+            "sentences_per_second": 264.94071793505634,
+            "batch_p50_ms": 56.05595650013129,
+            "batch_p95_ms": 80.39094604999946,
+            "amortized_ms_per_sentence": 3.774429267777274
+          },
+          {
+            "device": "cuda",
+            "precision": "fp16",
+            "batch_size": 16,
+            "sentences_processed": 1800,
+            "seconds": 2.4754703100011284,
+            "sentences_per_second": 727.1345540796164,
+            "batch_p50_ms": 21.046863500032487,
+            "batch_p95_ms": 28.224514549992815,
+            "amortized_ms_per_sentence": 1.3752612833339601
+          }
+        ],
+        "mixed_precision_speedup": 2.744517942530281
+      }
+    },
+    "improve_01": {
+      "test": {
+        "sentences": 11597,
+        "words": 267155,
+        "metrics": {
+          "LOC": {
+            "precision": 0.9015063731170336,
+            "recall": 0.9145256087321578,
+            "f1": 0.9079693231077026,
+            "support": 5955
+          },
+          "MISC": {
+            "precision": 0.8301775147928994,
+            "recall": 0.8316538233550682,
+            "f1": 0.8309150133254367,
+            "support": 5061
+          },
+          "ORG": {
+            "precision": 0.8763594733829422,
+            "recall": 0.8877935633516961,
+            "f1": 0.8820394642085554,
+            "support": 3449
+          },
+          "PER": {
+            "precision": 0.94422004231583,
+            "recall": 0.9422264875239923,
+            "f1": 0.9432222115476991,
+            "support": 5210
+          },
+          "ALL": {
+            "precision": 0.8900222177337912,
+            "recall": 0.8958576874205845,
+            "f1": 0.8929304187036146,
+            "support": 19675
+          }
+        }
+      },
+      "benchmark": {
+        "runs": [
+          {
+            "device": "cuda",
+            "precision": "fp32",
+            "batch_size": 16,
+            "sentences_processed": 1800,
+            "seconds": 8.658590077000554,
+            "sentences_per_second": 207.88603964302038,
+            "batch_p50_ms": 69.3970239999544,
+            "batch_p95_ms": 102.13349025002572,
+            "amortized_ms_per_sentence": 4.810327820555863
+          },
+          {
+            "device": "cuda",
+            "precision": "fp16",
+            "batch_size": 16,
+            "sentences_processed": 1800,
+            "seconds": 2.310964489003254,
+            "sentences_per_second": 778.8955687399424,
+            "batch_p50_ms": 19.33673999997154,
+            "batch_p95_ms": 26.81226515013577,
+            "amortized_ms_per_sentence": 1.2838691605573633
+          }
+        ],
+        "mixed_precision_speedup": 3.7467430236174266
+      }
+    },
+    "selected": {
+      "test": {
+        "sentences": 11597,
+        "words": 267155,
+        "metrics": {
+          "LOC": {
+            "precision": 0.9252273492758505,
+            "recall": 0.9225860621326616,
+            "f1": 0.9239048179601446,
+            "support": 5955
+          },
+          "MISC": {
+            "precision": 0.8336201950659782,
+            "recall": 0.8612922347362182,
+            "f1": 0.8472303206997085,
+            "support": 5061
+          },
+          "ORG": {
+            "precision": 0.9093242087254063,
+            "recall": 0.9246158306755581,
+            "f1": 0.9169062679700977,
+            "support": 3449
+          },
+          "PER": {
+            "precision": 0.9541706615532118,
+            "recall": 0.9550863723608445,
+            "f1": 0.9546282973621103,
+            "support": 5210
+          },
+          "ALL": {
+            "precision": 0.9059278998441349,
+            "recall": 0.9157814485387548,
+            "f1": 0.9108280254777069,
+            "support": 19675
+          }
+        }
+      },
+      "benchmark": {
+        "runs": [
+          {
+            "device": "cuda",
+            "precision": "fp32",
+            "batch_size": 16,
+            "sentences_processed": 1800,
+            "seconds": 9.507721508999339,
+            "sentences_per_second": 189.31980688498783,
+            "batch_p50_ms": 79.25846599994202,
+            "batch_p95_ms": 119.63527799999834,
+            "amortized_ms_per_sentence": 5.282067504999633
+          },
+          {
+            "device": "cuda",
+            "precision": "fp16",
+            "batch_size": 16,
+            "sentences_processed": 1800,
+            "seconds": 4.458470297999838,
+            "sentences_per_second": 403.72591487432743,
+            "batch_p50_ms": 30.95058600001721,
+            "batch_p95_ms": 51.004161499952254,
+            "amortized_ms_per_sentence": 2.4769279433332434
+          }
+        ],
+        "mixed_precision_speedup": 2.1325075358839327
+      }
+    }
+  }
+}

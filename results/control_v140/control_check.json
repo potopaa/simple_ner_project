@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "maximum_absolute_difference": 0.0,
+  "tolerance": 0.0001,
+  "source_sha256": "63532594a24d22faec444b6cafc7d45910238ca3b9bc09af45a7e5419fb985c5",
+  "validation_data": {
+    "sentences": 11590,
+    "sha256": "14cbfe40afcfb0f3562f0c282f37e60242e533fb1198bf4d51aca2c566e699f9"
+  },
+  "reference_weights": {
+    "bytes": 1109863956,
+    "sha256": "68ed1f82d2aac53c816fdd427d232e1bb85567248c5d43706d20f08f9611cdff"
+  }
+}

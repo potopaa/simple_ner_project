@@ -1,0 +1,412 @@
+{
+  "rows": [
+    {
+      "profile_id": "improve_01",
+      "run_name": "xlmr_wikineural_improve_01",
+      "seed": 42,
+      "metrics": {
+        "LOC": {
+          "precision": 0.9084425277823851,
+          "recall": 0.9276761517615176,
+          "f1": 0.9179586021955919,
+          "support": 5904
+        },
+        "MISC": {
+          "precision": 0.8243944636678201,
+          "recall": 0.8267187161136413,
+          "f1": 0.8255549539794261,
+          "support": 4611
+        },
+        "ORG": {
+          "precision": 0.8663697104677061,
+          "recall": 0.8861047835990888,
+          "f1": 0.8761261261261262,
+          "support": 3512
+        },
+        "PER": {
+          "precision": 0.9476156069364162,
+          "recall": 0.9377904898105113,
+          "f1": 0.9426774483378256,
+          "support": 5594
+        },
+        "ALL": {
+          "precision": 0.8921186997623982,
+          "recall": 0.899393506956832,
+          "f1": 0.8957413329272625,
+          "support": 19621
+        }
+      },
+      "status": "measured_control"
+    },
+    {
+      "profile_id": "improve_02",
+      "run_name": "xlmr_wikineural_improve_02",
+      "seed": 42,
+      "metrics": {
+        "LOC": {
+          "precision": 0.9077025232403718,
+          "recall": 0.9261517615176151,
+          "f1": 0.9168343393695505,
+          "support": 5904
+        },
+        "MISC": {
+          "precision": 0.8097242685750369,
+          "recall": 0.8343092604641076,
+          "f1": 0.8218329416791286,
+          "support": 4611
+        },
+        "ORG": {
+          "precision": 0.8654494382022472,
+          "recall": 0.8772779043280182,
+          "f1": 0.8713235294117647,
+          "support": 3512
+        },
+        "PER": {
+          "precision": 0.9451682953311618,
+          "recall": 0.9336789417232749,
+          "f1": 0.939388489208633,
+          "support": 5594
+        },
+        "ALL": {
+          "precision": 0.8871154523941392,
+          "recall": 0.897966464502319,
+          "f1": 0.8925079783192341,
+          "support": 19621
+        }
+      },
+      "criteria": {
+        "micro_f1_gain_at_least_0_5pp": false,
+        "other_type_f1_drop_at_most_1pp": true,
+        "misc_recall_gain_at_least_1pp": false,
+        "misc_precision_drop_at_most_1pp": false,
+        "misc_f1_not_lower": false,
+        "misc_to_loc_alignments_reduced": true
+      },
+      "decision": "retain_control",
+      "report_directory": "/content/drive/MyDrive/NER/simple_ner_runs/xlmr_wikineural_improve_02/reports/20261225T152647574431Z",
+      "training_data": {
+        "sentences": 10000,
+        "sha256": "04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a"
+      }
+    },
+    {
+      "profile_id": "improve_03",
+      "run_name": "xlmr_wikineural_improve_03",
+      "seed": 42,
+      "metrics": {
+        "LOC": {
+          "precision": 0.9039063787703973,
+          "recall": 0.9288617886178862,
+          "f1": 0.9162141842786735,
+          "support": 5904
+        },
+        "MISC": {
+          "precision": 0.8221081890100492,
+          "recall": 0.8338755150726523,
+          "f1": 0.8279500430663222,
+          "support": 4611
+        },
+        "ORG": {
+          "precision": 0.8757062146892656,
+          "recall": 0.8826879271070615,
+          "f1": 0.8791832104367554,
+          "support": 3512
+        },
+        "PER": {
+          "precision": 0.9437330928764652,
+          "recall": 0.9354665713264212,
+          "f1": 0.9395816500583536,
+          "support": 5594
+        },
+        "ALL": {
+          "precision": 0.8907156185385042,
+          "recall": 0.9001579939860354,
+          "f1": 0.8954119138149557,
+          "support": 19621
+        }
+      },
+      "criteria": {
+        "micro_f1_gain_at_least_0_5pp": false,
+        "other_type_f1_drop_at_most_1pp": true
+      },
+      "decision": "retain_control",
+      "report_directory": "/content/drive/MyDrive/NER/simple_ner_runs/xlmr_wikineural_improve_03/reports/20261225T160325370492Z",
+      "training_data": {
+        "sentences": 10000,
+        "sha256": "04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a"
+      }
+    },
+    {
+      "profile_id": "improve_04_lr_high",
+      "run_name": "xlmr_wikineural_improve_04_lr_high",
+      "seed": 42,
+      "metrics": {
+        "LOC": {
+          "precision": 0.9057383826690921,
+          "recall": 0.9276761517615176,
+          "f1": 0.9165760187432013,
+          "support": 5904
+        },
+        "MISC": {
+          "precision": 0.8383259911894273,
+          "recall": 0.8254174799392756,
+          "f1": 0.8318216588351,
+          "support": 4611
+        },
+        "ORG": {
+          "precision": 0.8679350867375489,
+          "recall": 0.8832574031890661,
+          "f1": 0.8755292125317528,
+          "support": 3512
+        },
+        "PER": {
+          "precision": 0.9383549475928229,
+          "recall": 0.9442259563818377,
+          "f1": 0.9412812973358282,
+          "support": 5594
+        },
+        "ALL": {
+          "precision": 0.8927235977766549,
+          "recall": 0.9004128229957699,
+          "f1": 0.896551724137931,
+          "support": 19621
+        }
+      },
+      "criteria": {
+        "micro_f1_gain_at_least_0_5pp": false,
+        "other_type_f1_drop_at_most_1pp": true
+      },
+      "decision": "retain_control",
+      "report_directory": "/content/drive/MyDrive/NER/simple_ner_runs/xlmr_wikineural_improve_04_lr_high/reports/20261225T171724749295Z",
+      "training_data": {
+        "sentences": 10000,
+        "sha256": "04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a"
+      }
+    },
+    {
+      "profile_id": "improve_04_lr_low",
+      "run_name": "xlmr_wikineural_improve_04_lr_low",
+      "seed": 42,
+      "metrics": {
+        "LOC": {
+          "precision": 0.9041005291005291,
+          "recall": 0.9261517615176151,
+          "f1": 0.9149933065595716,
+          "support": 5904
+        },
+        "MISC": {
+          "precision": 0.8127567567567567,
+          "recall": 0.815224463240078,
+          "f1": 0.813988739714162,
+          "support": 4611
+        },
+        "ORG": {
+          "precision": 0.8528587443946188,
+          "recall": 0.8664578587699316,
+          "f1": 0.8596045197740113,
+          "support": 3512
+        },
+        "PER": {
+          "precision": 0.939183163902265,
+          "recall": 0.9413657490168037,
+          "f1": 0.9402731898937594,
+          "support": 5594
+        },
+        "ALL": {
+          "precision": 0.8835147118097542,
+          "recall": 0.8937363029407268,
+          "f1": 0.8885961134054574,
+          "support": 19621
+        }
+      },
+      "criteria": {
+        "micro_f1_gain_at_least_0_5pp": false,
+        "other_type_f1_drop_at_most_1pp": false
+      },
+      "decision": "retain_control",
+      "report_directory": "/content/drive/MyDrive/NER/simple_ner_runs/xlmr_wikineural_improve_04_lr_low/reports/20261225T164644602106Z",
+      "training_data": {
+        "sentences": 10000,
+        "sha256": "04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a"
+      }
+    },
+    {
+      "profile_id": "improve_04_scheduler",
+      "run_name": "xlmr_wikineural_improve_04_scheduler",
+      "seed": 42,
+      "metrics": {
+        "LOC": {
+          "precision": 0.9035885563089135,
+          "recall": 0.9254742547425474,
+          "f1": 0.9144004685800351,
+          "support": 5904
+        },
+        "MISC": {
+          "precision": 0.8266608959099762,
+          "recall": 0.8284536976794622,
+          "f1": 0.8275563258232237,
+          "support": 4611
+        },
+        "ORG": {
+          "precision": 0.8617728531855956,
+          "recall": 0.8858200455580866,
+          "f1": 0.87363100252738,
+          "support": 3512
+        },
+        "PER": {
+          "precision": 0.9472072072072072,
+          "recall": 0.9397568823739721,
+          "f1": 0.9434673366834171,
+          "support": 5594
+        },
+        "ALL": {
+          "precision": 0.8902562033487996,
+          "recall": 0.8996483359665665,
+          "f1": 0.8949276280767574,
+          "support": 19621
+        }
+      },
+      "criteria": {
+        "micro_f1_gain_at_least_0_5pp": false,
+        "other_type_f1_drop_at_most_1pp": true
+      },
+      "decision": "retain_control",
+      "report_directory": "/content/drive/MyDrive/NER/simple_ner_runs/xlmr_wikineural_improve_04_scheduler/reports/20261225T181501415048Z",
+      "training_data": {
+        "sentences": 10000,
+        "sha256": "04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a"
+      }
+    },
+    {
+      "profile_id": "improve_04_warmup",
+      "run_name": "xlmr_wikineural_improve_04_warmup",
+      "seed": 42,
+      "metrics": {
+        "LOC": {
+          "precision": 0.8955856002606287,
+          "recall": 0.9312330623306233,
+          "f1": 0.9130615295192229,
+          "support": 5904
+        },
+        "MISC": {
+          "precision": 0.8282342657342657,
+          "recall": 0.8219475168076339,
+          "f1": 0.8250789158593665,
+          "support": 4611
+        },
+        "ORG": {
+          "precision": 0.8651371012870733,
+          "recall": 0.8804100227790432,
+          "f1": 0.872706745695738,
+          "support": 3512
+        },
+        "PER": {
+          "precision": 0.9469395146685984,
+          "recall": 0.9347515194851627,
+          "f1": 0.9408060453400503,
+          "support": 5594
+        },
+        "ALL": {
+          "precision": 0.8888496289939932,
+          "recall": 0.89745680648285,
+          "f1": 0.8931324812335159,
+          "support": 19621
+        }
+      },
+      "criteria": {
+        "micro_f1_gain_at_least_0_5pp": false,
+        "other_type_f1_drop_at_most_1pp": true
+      },
+      "decision": "retain_control",
+      "report_directory": "/content/drive/MyDrive/NER/simple_ner_runs/xlmr_wikineural_improve_04_warmup/reports/20261225T173854208809Z",
+      "training_data": {
+        "sentences": 10000,
+        "sha256": "04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a"
+      }
+    },
+    {
+      "profile_id": "improve_05",
+      "run_name": "xlmr_wikineural_improve_05",
+      "seed": 42,
+      "metrics": {
+        "LOC": {
+          "precision": 0.8995254459171985,
+          "recall": 0.9310636856368564,
+          "f1": 0.9150228880565958,
+          "support": 5904
+        },
+        "MISC": {
+          "precision": 0.8212728857890148,
+          "recall": 0.8171763175016266,
+          "f1": 0.8192194803783021,
+          "support": 4611
+        },
+        "ORG": {
+          "precision": 0.862049706785814,
+          "recall": 0.8789863325740319,
+          "f1": 0.8704356407725927,
+          "support": 3512
+        },
+        "PER": {
+          "precision": 0.9446242358863718,
+          "recall": 0.9392205934930282,
+          "f1": 0.9419146647543921,
+          "support": 5594
+        },
+        "ALL": {
+          "precision": 0.8873097470013104,
+          "recall": 0.8973039090770093,
+          "f1": 0.8922788434736335,
+          "support": 19621
+        }
+      },
+      "criteria": {
+        "micro_f1_gain_at_least_0_5pp": false,
+        "other_type_f1_drop_at_most_1pp": true
+      },
+      "decision": "retain_control",
+      "report_directory": "/content/drive/MyDrive/NER/simple_ner_runs/xlmr_wikineural_improve_05/reports/20261225T184055848969Z",
+      "training_data": {
+        "sentences": 10000,
+        "sha256": "04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a"
+      }
+    }
+  ],
+  "seed_groups": {
+    "improve_02:04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a": {
+      "n_runs": 1,
+      "mean_f1": 0.8925079783192341,
+      "sample_sd_f1": null
+    },
+    "improve_03:04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a": {
+      "n_runs": 1,
+      "mean_f1": 0.8954119138149557,
+      "sample_sd_f1": null
+    },
+    "improve_04_lr_high:04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a": {
+      "n_runs": 1,
+      "mean_f1": 0.896551724137931,
+      "sample_sd_f1": null
+    },
+    "improve_04_lr_low:04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a": {
+      "n_runs": 1,
+      "mean_f1": 0.8885961134054574,
+      "sample_sd_f1": null
+    },
+    "improve_04_scheduler:04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a": {
+      "n_runs": 1,
+      "mean_f1": 0.8949276280767574,
+      "sample_sd_f1": null
+    },
+    "improve_04_warmup:04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a": {
+      "n_runs": 1,
+      "mean_f1": 0.8931324812335159,
+      "sample_sd_f1": null
+    },
+    "improve_05:04227ca7397313a409d78b468d27d3fde58d74985c03ac01718464069115ea5a": {
+      "n_runs": 1,
+      "mean_f1": 0.8922788434736335,
+      "sample_sd_f1": null
+    }
+  }
+}
