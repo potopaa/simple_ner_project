@@ -1,5 +1,12 @@
 # Simple NER
 
+[![CI](https://github.com/potopaa/simple_ner_project/actions/workflows/ci.yml/badge.svg)](https://github.com/potopaa/simple_ner_project/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.10–3.13-blue)
+![Tests](https://img.shields.io/badge/tests-70%20passed-brightgreen)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Test F1](https://img.shields.io/badge/Test%20F1-91.08%25-blue)
+
+
 This project trains and evaluates English named entity recognition (NER) models.
 It compares XLM-R, BERT, RoBERTa, DeBERTa and DistilBERT on WikiNEuRal.
 The selected model is DeBERTa-v3-base. Training and inference run locally or
